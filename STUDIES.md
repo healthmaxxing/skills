@@ -99,6 +99,17 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | [Theanine, caffeine and attention, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12422004) | Theanine with caffeine, both found in tea, likely improves attention a little. The effect on mood is not conclusive. Most doses were higher than two cups of tea give, and tea itself was not pooled. Partly funded by a tea company. |
 | **Disagrees:** [Drinking tea, 14 trials, 2020](https://pubmed.ncbi.nlm.nih.gov/33188386/) | No significant effect on blood pressure or cholesterol. The trials were small and short, 7 weeks on average. Abstract read. |
 
+### What is good in infusions
+
+| Source | Finding |
+|---|---|
+| [Hibiscus tea and blood pressure, US Department of Agriculture, 2008](https://www.ars.usda.gov/news-events/news/research-news/2008/study-shows-consuming-hibiscus-tea-lowers-blood-pressure/) | 65 adults, three cups a day for six weeks: the upper number fell by 7.2 points, against 1.3 with a placebo drink. Partly funded by a tea company. |
+| [Hibiscus, 17 trials, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9086798) | The upper number fell by about 7 mmHg more than in the comparison groups. No clear effect on the lower one. Seven trials used tea and ten used capsules, and results varied a lot. If you take blood pressure medicine, ask a doctor first: interactions are poorly studied. |
+| [Chamomile and sleep, 10 trials, 2024](https://doaj.org/article/e8c50be3526a4d56837aa697a826ec48) | Better sleep quality scores, mainly from waking up less. Sleep was not longer, and results varied a lot. Abstract read. |
+| [Chamomile tea in new mothers, 2016](https://pubmed.ncbi.nlm.nih.gov/26483209/) | 80 women who slept badly. After two weeks of tea, one part of the sleep score was better. The gain was gone at four weeks. The other group got no placebo drink. Abstract read. |
+| [Ginger, 109 trials, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7019938/) | Consistent help for nausea in pregnancy, mixed results after chemotherapy or surgery. Mostly powder in capsules, not infusions. |
+| [Ginger in pregnancy, UK safety committee](https://www.gov.uk/government/publications/ginger/statement-on-the-safety-of-ginger-supplement-use-in-pregnancy) | Repeats the health service's advice that ginger foods or drinks may ease morning sickness. Ask a pharmacist before taking supplements. |
+
 **Not known:** how much plastic stays in the human body, for how long, and what it does over years.
 
 ## Ultra-processed food and additives
