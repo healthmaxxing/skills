@@ -14,6 +14,21 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | **Disagrees:** [30 trials, Food & Function, 2017](https://pubmed.ncbi.nlm.nih.gov/28752873/) | Eating more linoleic acid, the main omega-6, did not significantly change most inflammation markers. |
 | **Disagrees:** [American Heart Association commentary](https://professional.heart.org/en/science-news/omega-6-fatty-acids-and-risk-for-cardiovascular-disease/commentary) | Finds no compelling human evidence that omega-6 promotes artery disease, and rates it better than saturated fat. |
 
+## Canned sardines and frying
+
+**Our rule:** no sardines fried in seed oil before canning. Prefer steam-cooked. An ingredient list with no oil does not prove the fish was not fried.
+
+| Source | Finding |
+|---|---|
+| [Frying sardines, J. Agric. Food Chem., 1992](https://doi.org/10.1021/jf00023a039) | A 4-minute lab fry in sunflower oil cut omega-3 by 3.3 times and raised omega-6 19.9 times. Olive oil also changed both, less strongly. The fish were opened and floured and the oil started at 180 °C, so the figures do not apply to tins. We read the abstract and method, not the full paper. |
+| [French quality label rules LA 33/99](https://extranet.inao.gouv.fr/fichier/PNO-CDC-LA3399.pdf) | One real process: fried in sunflower oil at 115 to 120 °C for 2 min 30 to 4 min, drained at least 4 hours, then covered with olive oil. We read the consultation draft, not the final text. |
+| [Ciqual food table, sardines in oil, drained](https://ciqual.anses.fr/#/aliments/26034/european-pilchard-or-sardine-in-oil-canned-drained) | Tins still hold about 1.7 g of EPA and DHA per 100 g, with 0.9 g of the main omega-6. It cannot show what the frying alone changed. |
+| [Frying oils and reuse, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6412032/) | Sunflower oil forms more breakdown products with each reuse. Tested on potato chips at 170 °C. |
+| [Inflammation, NIEHS](https://www.niehs.nih.gov/health/topics/conditions/inflammation) | A normal defence that does damage when it lasts too long. |
+| **Disagrees:** [Oil from 22 sardine tins, Foods, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12071350/) | No breakdown products in the packing oil of fresh tins. It tested the oil, not the fish. |
+
+**Not known:** how much the short industrial fry changes a tin. We found no published measurement.
+
 ## Ultra-processed food and additives
 
 **Our rule:** whole foods, no avoidable additives.
@@ -41,4 +56,4 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | No alcohol for health | [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol/) | No form of drinking is risk-free. |
 | Raw milk preferred, for healthy adults only | **Disagrees:** [CDC on raw milk](https://www.cdc.gov/food-safety/foods/raw-milk.html) | Raw milk can carry Listeria, E. coli, Salmonella and other germs, and pasteurized milk has the same nutritional benefits. Young children, pregnant women, people over 65 and people with weak immunity are most at risk: pasteurized only for them. |
 
-*Links checked on 29 December 2026.*
+*Links checked on 29 and 30 December 2026.*
