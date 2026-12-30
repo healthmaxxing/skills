@@ -59,10 +59,19 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [SGS, 2020](https://www.sgs.com/en-us/news/2020/01/the-hidden-plastic-in-teabags) and [a tea bag paper patent](https://patents.google.com/patent/US5173154) | Paper bags are often closed with plastic fibers melted by heat, roughly a quarter of the bag in some cases. |
 | [How PLA is made, review, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8198026) | Bacteria ferment plant sugars into lactic acid, which is then linked into long chains, commonly with a tin catalyst. The result is a new molecule, not one the plant made. |
 | Bleached tea bag paper: [a paper maker's range](https://ahlstrom.com/products/beverage-filter-media-and-packaging-solutions/tea-packaging-solutions/infuse-heatsealable-teabags) and [a pulp used for tea bags](https://canopyplanet.org/tools-and-resources/ecopaper-database/celesa-celtex-abaca-pulp) | Tea bag paper is sold bleached or unbleached. That pulp is whitened with chlorine dioxide or without any chlorine. We found no study showing harm from bleached tea bags. |
+| [Tin left in PLA, patent](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8663992) | The tin catalyst is deactivated rather than removed. The makers measured about 8 mg/kg of tin in PLA granules. This shows tin in the plastic, not in the tea, and not harm. |
+| [PLA in industrial compost, Polymers, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7956588) | Two to three weeks in a hot tunnel, then weeks outdoors, left about ten times less PLA. The finished compost still held about 83 small pieces per gram. The PLA came from greenhouse fibers, not tea bags. |
+| [PLA cups in compost, Microplastics, 2025](https://epub.uni-bayreuth.de/id/eprint/9383/1/microplastics-04-00059-v2.pdf) | After 48 days of pilot composting, most cups were still intact. Cups are thicker than tea bags. |
 | [PLA tea bags in soil, University of Bath, 2024](https://www.bath.ac.uk/announcements/study-says-biodegradable-teabags-dont-readily-degrade-in-the-environment-and-can-harm-earthworms/) | Bags made only of PLA were intact after 7 months. Bags mixing PLA and cellulose lost 60 to 80 % of their mass. |
 | [Paper cups, review, 2020](https://bioresources.cnr.ncsu.edu/resources/the-future-of-single-use-paper-coffee-cups-current-progress-and-outlook/) | Paper needs a barrier, mostly polyethylene. Alternatives include PLA and water-based coatings. |
+| [Compostable cup lining and hot tea, Food Chemistry, 2022](https://zaguan.unizar.es/record/164010/files/texto_completo.pdf) | A paper, PLA and polyester material released small plastic molecules into hot tea. Five passed the safety threshold the authors used, after 2 hours of contact. With cold tea, none did. |
+| [Recycled plastic in food packaging, review, 2023](https://www.cambridge.org/core/product/BBDE514AAFE9F1ABB3D677927B343342/core-reader) | Recycling can add unwanted chemicals, including benzene, styrene and BPA, and some can pass into drinks. Mostly about PET packaging, with few direct comparisons to new plastic. |
 | [Plastic kettles, npj Emerging Contaminants, 2025](https://www.nature.com/articles/s44454-025-00018-w) | Release of the smallest particles fell by 96 % over 150 boils but did not stop. The kettles were new, so years of use were not tested. |
 | [Heated polypropylene, summary](https://www.nespsustainable.edu.au/node/241) | Heat weakens this plastic, which then breaks into fragments more easily. |
+
+### Instant tea
+
+Flavored instant tea mixes can list sugar and citric acid before the tea. Some add maltodextrin, an anti-caking agent or flavorings. This comes from two labels on [Open Food Facts](https://world.openfoodfacts.org/), not from a study. Plain instant tea can be tea alone.
 
 ### What it may do
 
@@ -77,7 +86,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [Tea and mortality, 498,043 adults, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10623338/) | Two or more cups a day went with a modestly lower risk of death. Observational: it cannot prove that tea is the reason. |
 | **Disputed:** [Environmental Science & Technology, 2019](https://pubmed.ncbi.nlm.nih.gov/31552738/) | The famous "billions of particles per bag". Dried residues were probably counted as plastic. |
 | **Disagrees:** [German risk institute BfR](https://www.bfr.bund.de/en/notification/bfr-assesses-study-on-tea-bags-and-microplastic-particles/) | Calls those counts clearly too high. A study it relies on found 5,800 to 20,400 microplastic particles per bag. It considers a health risk from microplastics in food unlikely. |
-| **Mixed:** [PLA tea bags and gut cells, 2023](https://www.sciencedirect.com/science/article/pii/S0304389423011822) | About a million PLA nanoparticles per bag, readily taken up by gut cells in a dish. No significant cell damage after 48 hours, and a slight, early change in the gut barrier. Abstract read. |
+| **Mixed:** [PLA tea bags and gut cells, 2023](https://www.sciencedirect.com/science/article/pii/S0304389423011822) | About a million PLA nanoparticles per bag, readily taken up by gut cells in a dish. No significant cell damage or oxidative stress after 48 hours, and a slight, early change in the gut barrier. The doses were far from real life, by the authors' own account. |
 
 ### What is good in tea
 
@@ -85,7 +94,10 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 |---|---|
 | [Tea and blood pressure, 25 trials, 2014](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AD10B8AF38E3184FCFDDC9778F833835/S0007114514001731a.pdf/effects-of-tea-intake-on-blood-pressure-a-meta-analysis-of-randomised-controlled-trials.pdf) | Regular tea lowered blood pressure slightly: 1.8 mmHg for the upper number, 1.4 for the lower. No effect in the first week. |
 | [Tea and blood vessels, 9 studies, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3048861/) | Arteries widened better after tea, at about 2 to 3 cups a day. Funded and written by employees of a company that sold tea. |
+| [Green tea and gut bacteria, 2010](https://pubmed.ncbi.nlm.nih.gov/20080030/) | Gut bacteria turn tea polyphenols into new compounds. In 20 volunteers these were the main ones found in urine, about ten times more than the original ones. This shows absorption, not a health effect. |
+| [Green tea and cholesterol, 31 trials, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7240975) | "Bad" cholesterol (LDL) fell by about 4.6 mg/dL overall, mostly with extract capsules. For green tea as a drink, the effect was smaller and not significant. |
 | [Theanine, caffeine and attention, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12422004) | Theanine with caffeine, both found in tea, likely improves attention a little. The effect on mood is not conclusive. Most doses were higher than two cups of tea give, and tea itself was not pooled. Partly funded by a tea company. |
+| **Disagrees:** [Drinking tea, 14 trials, 2020](https://pubmed.ncbi.nlm.nih.gov/33188386/) | No significant effect on blood pressure or cholesterol. The trials were small and short, 7 weeks on average. Abstract read. |
 
 **Not known:** how much plastic stays in the human body, for how long, and what it does over years.
 
