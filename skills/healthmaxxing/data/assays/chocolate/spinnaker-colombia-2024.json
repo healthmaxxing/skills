@@ -1,0 +1,35 @@
+{
+  "category": "chocolate",
+  "id": "spinnaker-colombia-2024",
+  "brand": "Spinnaker",
+  "product": "70% Colombia 2024",
+  "market": "US",
+  "scope": "sample",
+  "lot": null,
+  "publisher": "Spinnaker Chocolate",
+  "lab": "IEH Analytical Laboratories",
+  "funding": null,
+  "url": "https://spinnakerchocolate.com/cdn/shop/files/1764794-IAL-Spinnaker_Chocolate-021126162623.pdf?v=15150752542079869094",
+  "locator": "IAL-83877",
+  "watch": "https://spinnakerchocolate.com/pages/heavy-metal-testing",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026-02-10",
+      "sample": "1764794-205739",
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.22,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-02-10",
+      "sample": "1764794-205739",
+      "analyte": "lead",
+      "op": "lt",
+      "value": 0.01,
+      "unit": "mg/kg"
+    }
+  ]
+}

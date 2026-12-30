@@ -1,0 +1,51 @@
+{
+  "category": "chocolate",
+  "id": "ridgewood-ecuador",
+  "brand": "Ridgewood Chocolate",
+  "product": "100% Ecuador",
+  "market": "US",
+  "scope": "sample",
+  "lot": null,
+  "publisher": "Ridgewood Chocolate",
+  "lab": "Advanced Laboratories",
+  "funding": null,
+  "url": "https://ridgewoodchocolate.com/Blog/lab-tested.html",
+  "locator": "January 2025, results table",
+  "watch": "https://ridgewoodchocolate.com/Blog/lab-tested.html",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2025-01",
+      "sample": null,
+      "analyte": "lead",
+      "op": "eq",
+      "value": 0.004,
+      "unit": "ppm"
+    },
+    {
+      "period": "2025-01",
+      "sample": null,
+      "analyte": "mercury",
+      "op": "eq",
+      "value": 0.003,
+      "unit": "ppm"
+    },
+    {
+      "period": "2025-01",
+      "sample": null,
+      "analyte": "arsenic",
+      "op": "eq",
+      "value": 0.051,
+      "unit": "ppm"
+    },
+    {
+      "period": "2025-01",
+      "sample": null,
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.262,
+      "unit": "ppm"
+    }
+  ]
+}

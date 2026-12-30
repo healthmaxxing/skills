@@ -1,0 +1,27 @@
+{
+  "category": "water",
+  "id": "volvic",
+  "brand": "Volvic",
+  "product": "Nature",
+  "market": "FR",
+  "scope": "composition",
+  "lot": null,
+  "publisher": "Volvic",
+  "lab": null,
+  "funding": null,
+  "url": "https://www.volvic.fr/nos-produits/eau-minerale-naturelle.html",
+  "locator": "Analyse caractéristique",
+  "watch": "https://www.volvic.fr/nos-produits/eau-minerale-naturelle.html",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": null,
+      "sample": null,
+      "analyte": "nitrate",
+      "op": "eq",
+      "value": 7.7,
+      "unit": "mg/L"
+    }
+  ]
+}

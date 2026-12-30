@@ -1,0 +1,35 @@
+{
+  "category": "chocolate",
+  "id": "spinnaker-guatemala-2025",
+  "brand": "Spinnaker",
+  "product": "70% Guatemala 2025",
+  "market": "US",
+  "scope": "sample",
+  "lot": null,
+  "publisher": "Spinnaker Chocolate",
+  "lab": "IEH Analytical Laboratories",
+  "funding": null,
+  "url": "https://spinnakerchocolate.com/cdn/shop/files/1769704-IAL-Spinnaker_Chocolate-070626150339.pdf?v=17012665585345289732",
+  "locator": "IAL-91868",
+  "watch": "https://spinnakerchocolate.com/pages/heavy-metal-testing",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026-07-01",
+      "sample": "1769704-220564",
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.08,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-07-01",
+      "sample": "1769704-220564",
+      "analyte": "lead",
+      "op": "lt",
+      "value": 0.01,
+      "unit": "mg/kg"
+    }
+  ]
+}

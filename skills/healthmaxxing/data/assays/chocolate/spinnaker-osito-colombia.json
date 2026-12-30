@@ -1,0 +1,35 @@
+{
+  "category": "chocolate",
+  "id": "spinnaker-osito-colombia",
+  "brand": "Spinnaker",
+  "product": "70% Osito Colombia",
+  "market": "US",
+  "scope": "sample",
+  "lot": null,
+  "publisher": "Spinnaker Chocolate",
+  "lab": "IEH Analytical Laboratories",
+  "funding": null,
+  "url": "https://spinnakerchocolate.com/cdn/shop/files/1774422-IAL-Spinnaker_Chocolate-111726155142_1.pdf?v=18227974634992391847",
+  "locator": "IAL-98791",
+  "watch": "https://spinnakerchocolate.com/pages/heavy-metal-testing",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026-11-12",
+      "sample": "1774422-235435",
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.28,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-11-12",
+      "sample": "1774422-235435",
+      "analyte": "lead",
+      "op": "lt",
+      "value": 0.01,
+      "unit": "mg/kg"
+    }
+  ]
+}

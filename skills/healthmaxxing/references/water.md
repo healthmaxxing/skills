@@ -1,0 +1,22 @@
+# Drinking water (536–555)
+
+- 536. Choose documented source water over prestigious mineral water with weaker evidence.
+- 537. Prefer low or moderate mineralization for routine use within this profile only.
+- 538. Do not rank by calcium or magnesium alone.
+- 539. Prefer lower comparable nitrate results. Keep nitrate distinct from nitrate as nitrogen.
+- 540. Lower natural fluoride is a profile preference, not a medical target.
+- 541. Exclude intentional fluoridation for profile fit only. Never suggest unsafe alternatives or abandoning dental care.
+- 542. Prefer a named spring. A brand with multiple sources needs the bottle's source for specific claims.
+- 543. Prefer naturally potable water at equal verified safety. Never infer safety from appearance or untreated origin.
+- 544. Accept mechanical filtration. Match any filter claim to the specific contaminant and validated performance.
+- 545. Accept validated UV for microbial control. No chemical removal claim.
+- 546. For ozone use already published treatment and byproduct data only. No automatic failure.
+- 547. Deprioritize remineralized reverse-osmosis products when comparable safe options exist. Never displace necessary treatment.
+- 548. Favor recent independent PFAS and pesticide panels with named compounds, limits and sampling location.
+- 549. For tap water evaluation use local authority notices and network, date and zone. Ask municipality only when needed. Never assume an address. Follow active advisories before preferences.
+- 550. Prefer intact glass for bottled water.
+- 551. PET is a downgrade, not an exclusion. Safe hydration first.
+- 552. Recycled content alone earns no health bonus.
+- 553. Deprioritize multilayer cartons for water.
+- 554. Prefer naturally sparkling at comparable quality. Added food-grade CO2 is not solvent extraction.
+- 555. Accept reintroduced gas from the same spring.

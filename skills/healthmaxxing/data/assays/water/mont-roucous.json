@@ -1,0 +1,35 @@
+{
+  "category": "water",
+  "id": "mont-roucous",
+  "brand": "Mont Roucous",
+  "product": "eau minérale naturelle",
+  "market": "FR",
+  "scope": "composition",
+  "lot": null,
+  "publisher": "Mont Roucous",
+  "lab": null,
+  "funding": null,
+  "url": "https://www.mont-roucous.com/eau-tres-faiblement-mineralisee/eau-mont-roucous/composition-mont-roucous",
+  "locator": "Composition",
+  "watch": "https://www.mont-roucous.com/eau-tres-faiblement-mineralisee/eau-mont-roucous/composition-mont-roucous",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": null,
+      "sample": null,
+      "analyte": "nitrate",
+      "op": "eq",
+      "value": 1.6,
+      "unit": "mg/L"
+    },
+    {
+      "period": null,
+      "sample": null,
+      "analyte": "fluoride",
+      "op": "lt",
+      "value": 0.1,
+      "unit": "mg/L"
+    }
+  ]
+}

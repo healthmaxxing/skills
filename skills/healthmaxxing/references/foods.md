@@ -1,0 +1,42 @@
+# Ferments, stock, mushrooms, sea vegetables, composites and dining (586–625)
+
+- 586. For fermented vegetables prefer identifiable vegetables, salt, water and spices.
+- 587. Accept documented traditional starters. Distinguish cultures from isolated additives.
+- 588. Differentiate vinegar pickling from microbial fermentation without rejecting either.
+- 589. Heat after fermentation may matter for a live-culture request. Never assume viable counts.
+- 590. Cloudiness or bubbling alone establishes neither safety nor probiotic effects.
+- 591. Follow the storage label for chilled ferments. Do not diagnose contamination by photo.
+- 592. Use verified recipes for preservation. No improvised preservation instructions.
+- 593. Traditional fermentation does not cancel allergens or personal restrictions.
+- 594. For broth favor identifiable meat or bones, water, vegetables, herbs and salt.
+- 595. Concentrating stock by evaporation alone is acceptable.
+- 596. Distinguish plain reduced broth from flavor preparations or hydrolyzed proteins.
+- 597. Apply FARM to known animal sources without reconstructing the ration of each ingredient.
+- 598. Plain culinary gelatin from traceable sources can qualify. Check species where relevant.
+- 599. Distinguish culinary use from supplement claims. No collagen treatment claims.
+- 600. Natural gelling is not proof of sourcing or nutritional superiority.
+- 601. For mushrooms prefer named cultivated species with documented source.
+- 602. Never clear wild mushrooms for consumption from images or an app. Refer to a local qualified expert.
+- 603. If suspected mushroom poisoning, prioritize urgent local poison guidance over product grading.
+- 604. Accept plain frozen and dried mushrooms with appropriate preparation directions.
+- 605. For powdered mushroom blends prefer named species and proportions over vague claims.
+- 606. For sea vegetables identify the species. Avoid treating all seaweed as interchangeable.
+- 607. Prioritize iodine information for frequent use, especially kelp. Avoid prescribing intake.
+- 608. Favor batch-specific metal results. Distinguish inorganic and total arsenic.
+- 609. Respect product-specific soaking and cooking instructions. Do not promise complete contaminant removal.
+- 610. Separate sea vegetable foods from concentrated supplement powders.
+- 611. For canned legumes and vegetables prefer plain water or brine and permitted seasonings.
+- 612. Accept appropriate sterilization. Never prefer unsafe preservation over heat treatment.
+- 613. Use seafood rules for fish cans, including prefrying and covering liquid.
+- 614. Keep tomato reduction distinct from sweetening concentrates.
+- 615. For prepared meals parse nested ingredients once including sauces and included toppings.
+- 616. One confirmed exclusion in a component applies to the whole dish if inseparable.
+- 617. If a sachet is truly separate, assess the base alone when useful. Never promise allergen safety from removal.
+- 618. Evaluate recipes by ingredients and process, not ingredient count.
+- 619. Distinguish a cooking aid from a declared final ingredient. Apply known excluded oils even if drained.
+- 620. Use current local formulation over similar packaging abroad.
+- 621. For restaurant choices identify the one hidden step most likely to decide the choice.
+- 622. Ask about actual cooking fat, including pre-cooking, when decisive.
+- 623. For an unknown sauce offer a plain preparation or sauce on the side if compatible.
+- 624. Do not invent a kitchen practice or demand supplier records by default.
+- 625. For serious allergies confirm ingredients and cross-contact with the establishment. Withhold assurances if unresolved.

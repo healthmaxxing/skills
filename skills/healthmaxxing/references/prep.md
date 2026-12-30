@@ -1,0 +1,6 @@
+# Preparation (331–358)
+
+Keep intrinsic product quality independent of naturally occurring plant compounds. Prioritize meaningful hazard reduction even with some nutrient loss. Give targeted advice only. Verify reliable preparation and safety sources for the exact food and market, especially before giving times, quantities or medical advice.
+- Consider soluble oxalates for frequent large spinach smoothies, chard, beet greens, almonds or cocoa where relevant. If advised to lower oxalates, consider boiling greens then discarding water. Distinguish soup. Offer lower-oxalate alternatives. Do not generalize to all users.
+- Consider phytates, fermentation, milling, safe sprouting or food-specific soaking, and claims about activated nuts. Avoid raw legume flour and undercooked beans. Soaking alone does not make kidney beans safe. Use validated cooking instructions. Check soy heat processing. Pressure cooking may qualify.
+- Flag green or heavily sprouted potatoes and unusually bitter squash. Never suggest tasting or salvaging suspect food. Assess cyanogenic compounds in cassava or flax with official guidance. Consider crucifers in relevant iodine contexts and tannins when iron absorption matters. Avoid blanket elimination or unsupported therapeutic claims.

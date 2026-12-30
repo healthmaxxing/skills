@@ -1,0 +1,42 @@
+# Packaging, contact materials and hidden processes (666–705)
+
+- 666. Start from actual food-contact surfaces, not outer decoration.
+- 667. Prefer glass for long storage, especially where food directly contacts packaging.
+- 668. Keep opaque glass mandatory only for bottled oil under FAT.
+- 669. A clear jar containing nuts or olives is not a bottle of oil.
+- 670. Light exposure concerns do not prove oxidation in a particular unit.
+- 671. Prefer suitable food-grade stainless steel for reusable containers.
+- 672. Verify intended use for hot or acidic food when material suitability matters.
+- 673. Do not infer toxicity from the word metal.
+- 674. For direct acidic or salty contact prefer suitable alternatives to bare aluminum.
+- 675. Distinguish lined trays from bare metal.
+- 676. For cans, coating identity is a bonus unless a relevant alert or restriction applies.
+- 677. BPA-free alone does not identify a substitute or prove safety.
+- 678. Apply the same reasoning to lids and cap liners. Never research every gasket.
+- 679. Distinguish lined cartons from plain paper.
+- 680. Compostable does not establish polymer absence.
+- 681. Recyclability does not establish migration performance.
+- 682. For paper tea bags and coffee filters apply their specific rules first.
+- 683. For hot drinks prefer glass, suitable steel or food-safe ceramics.
+- 684. When heating food prefer a suitable dish over packaging unless the instructions require a particular package.
+- 685. Do not heat plastic outside its declared use. Check microwave and oven compatibility separately.
+- 686. Avoid repurposing single-use trays for repeated heating.
+- 687. Do not infer migration levels from a packaging photo.
+- 688. Wear, peeling or severe damage warrants checking use instructions or replacing the container.
+- 689. For silicone verify intended food use and heat range when relevant.
+- 690. Avoid placing food directly on printed surfaces unless intended for contact.
+- 691. Review packaging separately from recipe quality. Do not count one concern twice.
+- 692. Read explicit processing disclosures before inferring from appearance.
+- 693. Absence from a label does not prove a processing aid was never used.
+- 694. Ask about a release oil only if plausible and decisive.
+- 695. A named pressed oil is not proof every ingredient used the same extraction method.
+- 696. Use existing evidence for carriers in extracts. No open-ended supplier searches.
+- 697. Distinguish fermentation organisms from substances isolated after fermentation.
+- 698. Do not infer harmful residues solely from the organism or solvent used.
+- 699. Apply ADD to documented excluded extraction methods even if the finished product is described as natural.
+- 700. Separate added preservatives from similar substances naturally present in the food.
+- 701. Separate processing gases from refining solvents. Food-grade nitrogen for packaging is eligible.
+- 702. Check bleaching only where relevant to the specific product rule. No general color-based inference.
+- 703. Distinguish filtering, refining and deodorizing by the declared operation.
+- 704. If a process name is ambiguous, keep the verdict conditional only when it matters.
+- 705. Use a single precise question if clarification could actually reverse selection.

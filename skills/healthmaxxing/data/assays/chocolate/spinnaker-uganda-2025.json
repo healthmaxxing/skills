@@ -1,0 +1,35 @@
+{
+  "category": "chocolate",
+  "id": "spinnaker-uganda-2025",
+  "brand": "Spinnaker",
+  "product": "70% Uganda 2025",
+  "market": "US",
+  "scope": "sample",
+  "lot": null,
+  "publisher": "Spinnaker Chocolate",
+  "lab": "IEH Analytical Laboratories",
+  "funding": null,
+  "url": "https://spinnakerchocolate.com/cdn/shop/files/1765262-IAL-Spinnaker_Chocolate-022626170610.pdf?v=7035196078420712829",
+  "locator": "IAL-84787",
+  "watch": "https://spinnakerchocolate.com/pages/heavy-metal-testing",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026-02-24",
+      "sample": "1765262-207108",
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.19,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-02-24",
+      "sample": "1765262-207108",
+      "analyte": "lead",
+      "op": "eq",
+      "value": 0.01,
+      "unit": "mg/kg"
+    }
+  ]
+}

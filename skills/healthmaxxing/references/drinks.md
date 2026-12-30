@@ -1,0 +1,32 @@
+# Juice, plant drinks, fermented and alcoholic drinks (556–585)
+
+- 556. Prefer whole fruit for routine selection. When comparing juices stay within that request.
+- 557. Prefer direct pressing over reconstitution.
+- 558. Separate pure juice from sweetened nectar using ingredients rather than imagery.
+- 559. A juice concentrate used for sweetness follows SUGAR, including in drinks.
+- 560. Prefer pulp where suitable. Do not equate pulp with whole fruit.
+- 561. Cloudiness alone proves neither freshness nor minimal processing.
+- 562. Accept necessary juice pasteurization. Never presume untreated juice safe, particularly for vulnerable users.
+- 563. High pressure is not an automatic exclusion or safety guarantee. Respect refrigeration instructions.
+- 564. Freshly pressed refers to production, not the current storage history.
+- 565. Prefer coconut water without sweetening or reconstitution.
+- 566. Distinguish plain sparkling water from flavored water under ADD.
+- 567. In flavored water allow actual fruit or herbs, not isolated added flavors.
+- 568. For plant drinks favor a named base, water and optional salt.
+- 569. Use declared base percentage to compare similar products, not a universal cutoff.
+- 570. Keep simple soy drinks eligible under SOY. Do not apply livestock exclusions.
+- 571. Distinguish naturally present sugars from added sugar. For hydrolyzed oats consider declared total sugars and process separately.
+- 572. Do not infer added enzymes from sweetness. Deprioritize documented extensive hydrolysis.
+- 573. Barista versions follow the same OIL and ADD exclusions.
+- 574. Do not penalize clinically necessary fortification. Check nutritional suitability before proposing dairy replacements.
+- 575. Never suggest ordinary plant drinks as infant formula.
+- 576. Apply ingredient rules to ready-to-drink teas and coffees before brewing preferences.
+- 577. For smoothies assess whole ingredients, concentrates and serving size separately.
+- 578. Kombucha fermentation alone earns no health bonus.
+- 579. For fermented drinks distinguish sugar used in fermentation from residual sugars. Keep stated recipe exclusions visible.
+- 580. Separate kefir made from milk and water. Route milk ingredients to dairy.
+- 581. Flag possible residual alcohol when avoidance matters. Verify actual content and market terms.
+- 582. Do not recommend starting alcohol for health. Prefer alcohol-free options when relevant.
+- 583. Do not treat organic wine or natural wine as safer because of labels.
+- 584. Distinguish intrinsic sulfites from added preservatives. For sensitivities prioritize actual allergen guidance.
+- 585. Treat removal of alcohol as process information. Do not equate dealcoholization with use of an extraction solvent.

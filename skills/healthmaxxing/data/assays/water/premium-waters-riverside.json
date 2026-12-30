@@ -1,0 +1,51 @@
+{
+  "category": "water",
+  "id": "premium-waters-riverside",
+  "brand": "Premium Waters",
+  "product": "Riverside MO • Purified Drinking Water",
+  "market": "US",
+  "scope": "annual",
+  "lot": null,
+  "publisher": "Premium Waters",
+  "lab": null,
+  "funding": null,
+  "url": "https://premiumwaters.com/wp-content/uploads/2017/06/2026-Riverside-Purified-Drinking-Water.pdf",
+  "locator": "2026 • Inorganic Chemicals, Result",
+  "watch": "https://premiumwaters.com/wp-content/uploads/2017/06/2026-Riverside-Purified-Drinking-Water.pdf",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026 rapport",
+      "sample": null,
+      "analyte": "arsenic",
+      "op": "ND",
+      "value": null,
+      "unit": "mg/L"
+    },
+    {
+      "period": "2026 rapport",
+      "sample": null,
+      "analyte": "cadmium",
+      "op": "ND",
+      "value": null,
+      "unit": "mg/L"
+    },
+    {
+      "period": "2026 rapport",
+      "sample": null,
+      "analyte": "lead",
+      "op": "ND",
+      "value": null,
+      "unit": "mg/L"
+    },
+    {
+      "period": "2026 rapport",
+      "sample": null,
+      "analyte": "fluoride",
+      "op": "ND",
+      "value": null,
+      "unit": "mg/L"
+    }
+  ]
+}

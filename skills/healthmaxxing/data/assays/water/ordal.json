@@ -1,0 +1,35 @@
+{
+  "category": "water",
+  "id": "ordal",
+  "brand": "Ordal",
+  "product": "eau embouteillée, source non précisée",
+  "market": "BE",
+  "scope": "survey",
+  "lot": null,
+  "publisher": "PAN Europe",
+  "lab": "TZW Karlsruhe",
+  "funding": "Co-funded by the European Union, per the briefing",
+  "url": "https://www.pan-europe.info/sites/pan-europe.info/files/public/resources/briefings/03122024_TFA%20The%20%E2%80%98Forever%20Chemical%E2%80%99%20in%20European%20Mineral%20Waters.pdf",
+  "locator": "p. 2 graphique et p. 3 méthode",
+  "watch": "https://www.pan-europe.info/sites/pan-europe.info/files/public/resources/briefings/03122024_TFA%20The%20%E2%80%98Forever%20Chemical%E2%80%99%20in%20European%20Mineral%20Waters.pdf",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2024 été",
+      "sample": null,
+      "analyte": "TFA",
+      "op": "eq",
+      "value": 360,
+      "unit": "ng/L"
+    },
+    {
+      "period": "2024 automne",
+      "sample": null,
+      "analyte": "TFA",
+      "op": "eq",
+      "value": 470,
+      "unit": "ng/L"
+    }
+  ]
+}

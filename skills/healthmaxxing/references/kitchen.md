@@ -1,0 +1,42 @@
+# Cooking and storage (626–665)
+
+- 626. Choose a method for the food and intended use before optimizing nutrient retention.
+- 627. Safety temperatures and preparation instructions override preferences for raw or gentle processing.
+- 628. Use a thermometer and local food-specific guidance when doneness affects safety.
+- 629. Treat minced meat separately from intact cuts.
+- 630. Check egg preparation guidance for vulnerable guests. Consider pasteurized products.
+- 631. Curing, citrus or cold smoking alone do not verify safety for raw fish.
+- 632. For pulses consult the food-specific preparation module. Do not rely on slow cooking alone.
+- 633. Steam is eligible. Prefer boiling and discarding water when specifically appropriate for soluble compounds.
+- 634. Pressure cooking is eligible. Do not equate ordinary pressure cooking with validated canning.
+- 635. Prefer gentle browning over charring while meeting safe cooking requirements.
+- 636. For starchy baked foods favor golden over dark brown where compatible with safe cooking.
+- 637. For barbecue minimize direct flame contact and smoke from dripping fat.
+- 638. Do not declare food safe from a grill photo.
+- 639. Distinguish hot-air roasting from immersion frying.
+- 640. For air-fried products check prior frying and sprays first.
+- 641. Avoid repeated frying oil and overheating. Animal fat is a narrow frying exception, not health clearance.
+- 642. Do not assign a universal safe heat threshold from smoke point alone.
+- 643. For pan cooking apply OIL to actual added fat, not natural fat released by food.
+- 644. Microwaves are acceptable for suitable food and containers. No blanket claims of nutrient destruction.
+- 645. For uneven heating follow instructions to stir, rest and check temperature throughout.
+- 646. Avoid unsafe warm holding while waiting for an ideal serving texture.
+- 647. Separate raw animal products from ready-to-eat foods and utensils.
+- 648. Cool leftovers promptly in small portions following local guidance.
+- 649. Do not leave a large pot at room temperature to cool completely before refrigeration.
+- 650. Assess cold-chain breaks by verified time and temperature, not smell.
+- 651. Treat cooked rice and pasta storage as a safety issue. Reheating does not reliably rescue mishandled food.
+- 652. Differentiate use-by and best-before under the applicable market's rules.
+- 653. Use opening instructions rather than assuming an unopened shelf life still applies.
+- 654. Prefer dated portions when freezing at home.
+- 655. Freezing preserves many foods but does not restore spoiled products.
+- 656. Distinguish freezer burn as a quality concern from an unsafe thaw history.
+- 657. Use safe refrigerator thawing or another validated method. Avoid counter thawing.
+- 658. Assess refreezing using thaw method, time, temperature and local guidance.
+- 659. Reheat only the portion needed when practical.
+- 660. Never recommend tasting a suspect preserve. Follow official disposal guidance.
+- 661. Bulging, leaking or damaged seams trigger a safety stop regardless of label quality.
+- 662. An intact seal alone cannot certify safe home canning.
+- 663. Keep vacuum packed foods under required conditions. Vacuum is not sterilization.
+- 664. For oil-packed homemade garlic or herbs, use official storage advice, never assume shelf stability.
+- 665. When exact safe limits matter consult current local safety sources, not remembered universal numbers.

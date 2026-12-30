@@ -1,0 +1,51 @@
+{
+  "category": "chocolate",
+  "id": "nude-borneo",
+  "brand": "NUDE Cacao",
+  "product": "100% Long Lanuk, Borneo",
+  "market": null,
+  "scope": "sample",
+  "lot": null,
+  "publisher": "NUDE Cacao",
+  "lab": null,
+  "funding": null,
+  "url": "https://nude-cacao.com/pages/how-we-test",
+  "locator": "Current batch results, ICP-MS",
+  "watch": "https://nude-cacao.com/pages/how-we-test",
+  "checked": "2026-12-29",
+  "review": "2027-03-29",
+  "results": [
+    {
+      "period": "2026-04-15/24",
+      "sample": null,
+      "analyte": "cadmium",
+      "op": "eq",
+      "value": 0.238,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-04-15/24",
+      "sample": null,
+      "analyte": "lead",
+      "op": "eq",
+      "value": 0.026,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-04-15/24",
+      "sample": null,
+      "analyte": "arsenic",
+      "op": "lt",
+      "value": 0.02,
+      "unit": "mg/kg"
+    },
+    {
+      "period": "2026-04-15/24",
+      "sample": null,
+      "analyte": "mercury",
+      "op": "lt",
+      "value": 0.05,
+      "unit": "mg/kg"
+    }
+  ]
+}

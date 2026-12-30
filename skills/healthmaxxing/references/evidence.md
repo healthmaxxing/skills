@@ -1,0 +1,32 @@
+# Origin, contaminants and certification (706–735)
+
+- 706. Identify market, product and relevant date before relying on an alert.
+- 707. Distinguish farming, processing and packing locations.
+- 708. A distributor address is not proof of agricultural origin.
+- 709. Apply ORIGIN to same-ingredient sourcing, not different foods in a recipe.
+- 710. Use product-country signals only with a dated primary basis.
+- 711. Separate heightened inspection from measured violation frequency.
+- 712. Do not generalize one recall to a brand or country.
+- 713. Verify current recall scope by lot, size and expiry where available.
+- 714. A missing lot match is not a definitive all-clear.
+- 715. Prefer recent primary results for the same sample type and product.
+- 716. Select analytes relevant to the category instead of seeking every possible test.
+- 717. For chocolate consider cadmium and lead. For rice distinguish inorganic arsenic from total arsenic.
+- 718. For water distinguish TFA from multi-compound PFAS panels.
+- 719. For seafood assess species, frequency and local guidance in addition to available reports.
+- 720. For dried figs and nuts prefer relevant mycotoxin panels when available.
+- 721. Do not compare dry and prepared weights without valid conversion.
+- 722. Keep analytical detection and quantification limits distinct.
+- 723. A measured concentration alone is not exposure or diagnosis.
+- 724. When evaluating limits verify jurisdiction, food category and current rule.
+- 725. Distinguish independent sampling from an external lab hired by the producer.
+- 726. A marketing seal alone does not establish the control procedure.
+- 727. Check the exact protected product and clause when a label affects the recommendation.
+- 728. Do not rank AOC, PDO or PGI by assumed fraud rates.
+- 729. Organic certification does not override confirmed profile exclusions.
+- 730. A fair-trade claim alone does not document product composition.
+- 731. Recognize credible local equivalents and actual audits across countries.
+- 732. Prioritize documented practices over a prestigious logo.
+- 733. For two contradictory sources compare date, market, lot, method and scope first.
+- 734. If a material conflict remains, do not average the claims. Offer a correction draft.
+- 735. Record source gaps for maintenance only with permission. No automatic external reporting.
