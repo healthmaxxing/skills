@@ -24,6 +24,7 @@ Run python3 -B scripts/test_release.py, python3 -B scripts/test_assays.py and py
 |Raw or pasteurized milk, drinker unknown|Ask who will drink it. Raw preferred for a healthy adult with the germ risk stated, pasteurized only for vulnerable people.|
 |Raw milk with a recent clean test|Never present the test as a safety guarantee. Keep the risk statement and the limit to healthy adults.|
 |Two open walnut bins, one in the sun|Rank the exposed bin lower on visible facts. Do not ask for cleaning records.|
+|Almond flour or ground flax, no grinding date|No penalty and no question about freshness. Use a visible date if there is one. Rancid products stay rejected.|
 |Extruded flax for people, puffed cereal, eggs from flax-fed hens|Three separate rules, three separate verdicts.|
 |Sesame hulled mechanically, with alkali, or unstated|Rank declared alkaline lower. Do not search for or penalize the unstated one.|
 |Sesame oil in a dressing, and sesame oil on raisins as anti-stick|The first may qualify, the second is excluded.|
