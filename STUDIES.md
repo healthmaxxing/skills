@@ -41,6 +41,40 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 **Not known:** how much the short industrial fry changes a tin. We found no published measurement.
 
+## Tea bags and plastic
+
+**Our rule:** no tea bags containing nylon, PET, PLA or plastic seals. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven.
+
+### What bags are made of and what they release
+
+| Source | Finding |
+|---|---|
+| [Plastic tea bags and loose tea, npj Science of Food, 2026](https://www.nature.com/articles/s41538-026-01175-x) | 555 to 2,498 microplastic particles per cup from plastic bags, 0.3 to 2.4 from loose tea. BPA from bagged tea reached up to 21.7 % of the EU daily limit, and the overall risk index stayed under the threshold. We read the abstract. News reports say the loose tea figure was calculated from the leaves. |
+| [Eight tea bags compared, Scientific Reports, 2026](https://www.nature.com/articles/s41598-026-71508-z) | About 1,200 to 13,700 particles per bag. Paper coated with PLA shed the most, but the two other bags declared as PLA shed less. For seven of eight, the released particles looked like polypropylene, whatever was declared. The dye used can also mark things that are not plastic. |
+| [EFSA review, 2025, slides](https://www.efsa.europa.eu/sites/default/files/2025-12/28_EFSA_MNP%20release%20from%20FCM%20during%20their%20use_12th%20FCM%20Network_T%20Hemy%20Dumas.pdf) | Release is real, mainly by rubbing and shedding fibers. Solid studies find about 10 to tens of thousands of particles per bag. Many early counts were too high. |
+| [SGS, 2020](https://www.sgs.com/en-us/news/2020/01/the-hidden-plastic-in-teabags) and [a tea bag paper patent](https://patents.google.com/patent/US5173154) | Paper bags are often closed with plastic fibers melted by heat, roughly a quarter of the bag in some cases. |
+| [PLA tea bags in soil, University of Bath, 2024](https://www.bath.ac.uk/announcements/study-says-biodegradable-teabags-dont-readily-degrade-in-the-environment-and-can-harm-earthworms/) | Bags made only of PLA were intact after 7 months. Bags mixing PLA and cellulose lost 60 to 80 % of their mass. |
+| [Paper cups, review, 2020](https://bioresources.cnr.ncsu.edu/resources/the-future-of-single-use-paper-coffee-cups-current-progress-and-outlook/) | Paper needs a barrier, mostly polyethylene. Alternatives include PLA and water-based coatings. |
+| [Plastic kettles, npj Emerging Contaminants, 2025](https://www.nature.com/articles/s44454-025-00018-w) | Release of the smallest particles fell by 96 % over 150 boils but did not stop. The kettles were new, so years of use were not tested. |
+| [Heated polypropylene, summary](https://www.nespsustainable.edu.au/node/241) | Heat weakens this plastic, which then breaks into fragments more easily. |
+
+### What it may do
+
+| Source | Finding |
+|---|---|
+| [Microplastics and health, rapid review, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11697325/) | Harm to digestion, breathing and fertility is rated "suspected". 28 of the 31 studies were on animals. |
+| [Tea bag particles and gut cells, Chemosphere, 2024](https://pubmed.ncbi.nlm.nih.gov/39542373/) | Particles released by tea bags entered human gut cells grown in a dish. Cellulose bags shed particles too. Not a test on people. |
+| [PLA against polyethylene, Journal of Hazardous Materials, 2025](https://www.sciencedirect.com/science/article/abs/pii/S0304389425025713) | In mice, over four weeks, PLA particles did more damage to gut and liver than polyethylene ones. One study, abstract read. |
+| [PLA in the gut, Nature Nanotechnology, 2023](https://www.nature.com/articles/s41565-023-01329-y) | Digestive enzymes cut PLA into smaller particles, which caused gut inflammation in mice. Abstract read. |
+| [BPA, European Environment Agency](https://www.eea.europa.eu/en/analysis/publications/human-exposure-to-bisphenol-a-in-europe) | BPA disturbs hormones and can damage fertility. |
+| [Nanoplastics in mice, Communications Biology, 2025](https://www.nature.com/articles/s42003-025-08709-1) | A single dose was seen leaving in the feces. Repeated doses for 5 weeks led to build-up in tissues. |
+| [Tea and mortality, 498,043 adults, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10623338/) | Two or more cups a day went with a modestly lower risk of death. Observational: it cannot prove that tea is the reason. |
+| **Disputed:** [Environmental Science & Technology, 2019](https://pubmed.ncbi.nlm.nih.gov/31552738/) | The famous "billions of particles per bag". Dried residues were probably counted as plastic. |
+| **Disagrees:** [German risk institute BfR](https://www.bfr.bund.de/en/notification/bfr-assesses-study-on-tea-bags-and-microplastic-particles/) | Calls those counts clearly too high. A study it relies on found 5,800 to 20,400 microplastic particles per bag. It considers a health risk from microplastics in food unlikely. |
+| **Mixed:** [PLA tea bags and gut cells, 2023](https://www.sciencedirect.com/science/article/pii/S0304389423011822) | About a million PLA nanoparticles per bag, readily taken up by gut cells in a dish. No significant cell damage after 48 hours, and a slight, early change in the gut barrier. Abstract read. |
+
+**Not known:** how much plastic stays in the human body, for how long, and what it does over years.
+
 ## Ultra-processed food and additives
 
 **Our rule:** whole foods, no avoidable additives.
@@ -63,7 +97,6 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 | Our rule | Source | Finding |
 |---|---|---|
-| No plastic tea bags | [Environmental Science & Technology, 2019](https://pubmed.ncbi.nlm.nih.gov/31552738/) | One plastic bag released billions of particles into a cup in the lab. Effects were tested on invertebrates, not people. |
 | Golden, not dark brown | [EFSA on acrylamide](https://www.efsa.europa.eu/fr/topics/topic/acrylamide) | Acrylamide forms in starchy food at high heat and may raise cancer risk. |
 | No alcohol for health | [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol/) | No form of drinking is risk-free. |
 | Raw milk preferred, for healthy adults only | **Disagrees:** [CDC on raw milk](https://www.cdc.gov/food-safety/foods/raw-milk.html) | Raw milk can carry Listeria, E. coli, Salmonella and other germs, and pasteurized milk has the same nutritional benefits. Young children, pregnant women, people over 65 and people with weak immunity are most at risk: pasteurized only for them. |
