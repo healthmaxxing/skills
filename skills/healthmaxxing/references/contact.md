@@ -14,7 +14,7 @@
 - 677. BPA-free alone does not identify a substitute or prove safety.
 - 678. Apply the same reasoning to lids and cap liners. Never research every gasket.
 - 679. Distinguish lined cartons from plain paper.
-- 680. Compostable does not establish polymer absence. PLA is a plastic, even plant-based or compostable. By profile choice, not proven harm, exclude it when confirmed in contact with hot food or drinks: cups, lids, capsules and trays as well as tea bags.
+- 680. Compostable does not establish polymer absence. PLA is a plastic, even plant-based or compostable. By profile choice, not proven harm, exclude it when confirmed in contact with hot food or drinks: cups, lids, capsules and trays as well as tea bags. PLA is a polyester like PET but a different one, so neither “plant-based” nor “PET-free” means plastic-free.
 - 681. Recyclability does not establish migration performance.
 - 682. For paper tea bags and coffee filters apply their specific rules first.
 - 683. For hot drinks prefer glass, suitable steel or food-safe ceramics. By the same choice exclude kettles where plastic touches the boiling water and paper cups with a confirmed plastic lining.
