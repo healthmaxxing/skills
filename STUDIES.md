@@ -53,6 +53,8 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [Eight tea bags compared, Scientific Reports, 2026](https://www.nature.com/articles/s41598-026-71508-z) | About 1,200 to 13,700 particles per bag. Paper coated with PLA shed the most, but the two other bags declared as PLA shed less. For seven of eight, the released particles looked like polypropylene, whatever was declared. The dye used can also mark things that are not plastic. |
 | [EFSA review, 2025, slides](https://www.efsa.europa.eu/sites/default/files/2025-12/28_EFSA_MNP%20release%20from%20FCM%20during%20their%20use_12th%20FCM%20Network_T%20Hemy%20Dumas.pdf) | Release is real, mainly by rubbing and shedding fibers. Solid studies find about 10 to tens of thousands of particles per bag. Many early counts were too high. |
 | [SGS, 2020](https://www.sgs.com/en-us/news/2020/01/the-hidden-plastic-in-teabags) and [a tea bag paper patent](https://patents.google.com/patent/US5173154) | Paper bags are often closed with plastic fibers melted by heat, roughly a quarter of the bag in some cases. |
+| [How PLA is made, review, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8198026) | Bacteria ferment plant sugars into lactic acid, which is then linked into long chains, commonly with a tin catalyst. The result is a new molecule, not one the plant made. |
+| Bleached tea bag paper: [a paper maker's range](https://ahlstrom.com/products/beverage-filter-media-and-packaging-solutions/tea-packaging-solutions/infuse-heatsealable-teabags) and [a pulp used for tea bags](https://canopyplanet.org/tools-and-resources/ecopaper-database/celesa-celtex-abaca-pulp) | Tea bag paper is sold bleached or unbleached. That pulp is whitened with chlorine dioxide or without any chlorine. We found no study showing harm from bleached tea bags. |
 | [PLA tea bags in soil, University of Bath, 2024](https://www.bath.ac.uk/announcements/study-says-biodegradable-teabags-dont-readily-degrade-in-the-environment-and-can-harm-earthworms/) | Bags made only of PLA were intact after 7 months. Bags mixing PLA and cellulose lost 60 to 80 % of their mass. |
 | [Paper cups, review, 2020](https://bioresources.cnr.ncsu.edu/resources/the-future-of-single-use-paper-coffee-cups-current-progress-and-outlook/) | Paper needs a barrier, mostly polyethylene. Alternatives include PLA and water-based coatings. |
 | [Plastic kettles, npj Emerging Contaminants, 2025](https://www.nature.com/articles/s44454-025-00018-w) | Release of the smallest particles fell by 96 % over 150 boils but did not stop. The kettles were new, so years of use were not tested. |
@@ -72,6 +74,14 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | **Disputed:** [Environmental Science & Technology, 2019](https://pubmed.ncbi.nlm.nih.gov/31552738/) | The famous "billions of particles per bag". Dried residues were probably counted as plastic. |
 | **Disagrees:** [German risk institute BfR](https://www.bfr.bund.de/en/notification/bfr-assesses-study-on-tea-bags-and-microplastic-particles/) | Calls those counts clearly too high. A study it relies on found 5,800 to 20,400 microplastic particles per bag. It considers a health risk from microplastics in food unlikely. |
 | **Mixed:** [PLA tea bags and gut cells, 2023](https://www.sciencedirect.com/science/article/pii/S0304389423011822) | About a million PLA nanoparticles per bag, readily taken up by gut cells in a dish. No significant cell damage after 48 hours, and a slight, early change in the gut barrier. Abstract read. |
+
+### What is good in tea
+
+| Source | Finding |
+|---|---|
+| [Tea and blood pressure, 25 trials, 2014](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AD10B8AF38E3184FCFDDC9778F833835/S0007114514001731a.pdf/effects-of-tea-intake-on-blood-pressure-a-meta-analysis-of-randomised-controlled-trials.pdf) | Regular tea lowered blood pressure slightly: 1.8 mmHg for the upper number, 1.4 for the lower. No effect in the first week. |
+| [Tea and blood vessels, 9 studies, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3048861/) | Arteries widened better after tea, at about 2 to 3 cups a day. Funded and written by employees of a company that sold tea. |
+| [Theanine, caffeine and attention, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12422004) | Theanine with caffeine, both found in tea, likely improves attention a little. The effect on mood is not conclusive. Most doses were higher than two cups of tea give, and tea itself was not pooled. Partly funded by a tea company. |
 
 **Not known:** how much plastic stays in the human body, for how long, and what it does over years.
 
