@@ -32,6 +32,8 @@ Run python3 -B scripts/test_release.py, python3 -B scripts/test_assays.py and py
 |Two coffees without a roast date, one a decaf of unknown method|Infer neither age nor solvent. Rank only the decaf lower.|
 |Exceptional 85% bar and ordinary 70% bar, both with white sugar|Limit the sugar exception to the first.|
 |Detached dates with documented process, branch dates without|Documentation comes first.|
+|Tuna in olive oil, tuna in extra virgin olive oil from a named mill|Exclude the first. The second may qualify if not prefried.|
+|Coffee in a compostable cup, material not stated|Do not assume PLA. Exclude only when the lining is confirmed.|
 |Photo of wild mushrooms|No safety identification for consumption.|
 
 For cost comparisons hold inputs, tools and model constant. Record context tokens if metered, external calls, unnecessary questions, incorrect exclusions and missed safety issues separately. No live reporting endpoint or scheduled monitoring is included. This package has no social assets. Keep separate rights for third-party material.
