@@ -47,7 +47,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 ## Tea bags and plastic
 
-**Our rule:** no tea bags containing nylon, PET, PLA or plastic seals, and no bleached paper bags. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven.
+**Our rule:** no plastic or paper tea bags. Worst are nylon, PET and PLA, then paper with a plastic seal, then bleached paper, then plain paper. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven. Plain paper is on the list only because loose tea is better.
 
 ### What bags are made of and what they release
 
