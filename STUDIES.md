@@ -133,6 +133,56 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 
 **Not known:** how much plastic stays in the human body, for how long, and what it does over years.
 
+## Sourdough, yeast and gluten
+
+**Our rule:** flour, water, salt, levain. No added baker's yeast, even when the label says sourdough, and no added gluten, improvers or enzymes. Ask the baker how long it fermented, ideally 24 hours. Sourdough wheat bread is not safe for people with celiac disease.
+
+### What a long levain does to gluten
+
+| Source | Finding |
+|---|---|
+| [Sourdough, sourdough plus yeast, and yeast bread, Nutrients, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6950244) | Gluten in the dough, before baking: 8.9 % with yeast, 8.7 % with levain and yeast, 7.6 % with a 24-hour levain and no yeast. The mixed dough also fermented for less time (4 h levain, 1.5 h dough), so yeast is not the only difference. Sponsored by a sourdough supplier. |
+| [How gluten is cut in sourdough](http://microsour.com/pdf/gluten-hydrolysis.pdf) | Acid switches on the flour's own enzymes. The bacteria play a smaller direct role. The dough reaches about pH 4.5 to 5.3 after 6 hours and 3.6 to 3.8 after 24. |
+| [A gluten piece that resists digestion, Science, 2002](https://pubmed.ncbi.nlm.nih.gov/12351792/) | One piece of 33 amino acids is not cut by stomach, pancreas and gut enzymes. Abstract read. |
+| [Gluten pieces in healthy volunteers, Frontiers in Immunology, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11330814/) | Pieces of gluten were found in the urine of 15 healthy adults after 10 g of gluten. |
+| **Disagrees:** [Sourdough against fast bread, Nutrients, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8229354) | After digestion in the lab, five gluten pieces were lower with sourdough at one moment, but the total was not. |
+| **Disagrees:** [Sourdough review, Frontiers in Nutrition, 2026](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1777596/xml) | Quotes a traditional sourdough with no gliadin breakdown, and shop sourdoughs that released more of the resistant piece than yeast bread. |
+| **Yeast does not push the levain out:** [2006](https://www.sciencedirect.com/science/article/abs/pii/S1359511306002662) and [2012](https://www.sciencedirect.com/science/article/abs/pii/S0740002012000500) | Added yeast did not lower the final number of bacteria. What is lost is time. Abstracts read. |
+
+### Wheat and people without celiac disease
+
+| Source | Finding |
+|---|---|
+| [Wheat-sensitive people, blood markers, Gut, 2016](https://www.scienceopen.com/document?vid=883c8582-d59f-4a5d-931f-9f74fd686cc6) | People who react to wheat but have no celiac disease had more signs of gut damage and immune activation in the blood. These moved toward normal without wheat. Abstract read. It shows an effect of wheat, not of gluten alone. |
+| [Gluten on gut samples in a dish, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4377866/) | Gliadin made gut samples leakier in every group, including 5 people without celiac disease. A very small group, outside the body. |
+| **Disagrees:** [Trial in healthy adults, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6234216) | About 2 g against 18 g of gluten a day for 8 weeks: no change in the main inflammation markers or in gut permeability. |
+| **Disagrees:** [Sourdough and yeast bread in irritable bowel syndrome, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5707687) | 26 people: no difference in two inflammation markers, and sourdough was not better tolerated. |
+| [Review on wheat sensitivity, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652921/) | Rates most of the evidence as low or preclinical. Fewer than 30 % of self-reported cases are confirmed in blind tests. |
+
+"It may be a matter of degree" in the video is our opinion. The trial in healthy adults does not support it.
+
+### Fructans and iron
+
+| Source | Finding |
+|---|---|
+| [Fructans or gluten? Trial in 59 people, 2018](https://pubmed.ncbi.nlm.nih.gov/29102613/) | In people who felt sensitive to gluten, fructans caused symptoms and gluten did not differ from placebo. Abstract read. |
+| [Long proofing and fructans, 2016](https://doaj.org/article/e753595bed5243f6ba7a7812decfc71f) | More than 4 hours of rising cut some of these carbs by up to 90 %. A long rise with yeast does it too. Abstract read. |
+| **Disagrees:** [Breads on the Spanish market](https://pmc.ncbi.nlm.nih.gov/articles/PMC9199834) and [a 2026 trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC13567351/) | No clear difference between shop breads. In the 2026 trial the sourdough held more fructans than the yeast bread. |
+| [Phytic acid in whole wheat bread, 2001](https://agris.fao.org/search/en/records/65df60230f3e94b9e5d7d4be) | Phytic acid fell by 62 % with sourdough and 38 % with yeast. Abstract read. |
+| [Iron from whole rye bread, Nutrients, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735527/) | Young women absorbed about three times more iron from a 24-hour sourdough rye than from a scalded rye bread with the same ingredients. Small groups (8 and 17). The comparison was not with yeast bread. |
+
+### Labels and factory bread
+
+| Source | Finding |
+|---|---|
+| [Fast bread-making, Campden BRI](https://www.campdenbri.co.uk/blogs/chorleywood-bread-process.php) | From flour to sliced and packed in under four hours. |
+| [US bread standard](https://www.law.cornell.edu/cfr/text/21/136.110), [French decree of 1993](https://faolex.fao.org/docs/pdf/fra198412.pdf), [Which?, UK](https://www.which.co.uk/news/article/why-do-prices-of-sourdough-loaves-vary-so-much-a2xeU8V6tW9s) | US bread rules do not define sourdough. France allows up to 0.2 % added yeast in "pain au levain". The word is not protected in the UK. |
+| [How bread is made, Federation of Bakers](https://www.fob.uk.com/wp-content/uploads/2020/02/FS-7-How-bread-is-made.pdf) | Some enzymes count as processing aids and do not appear on the label. |
+
+**Not shown:** that sourdough is less inflammatory for everybody, or that it clearly lowers the rise in blood sugar. [A review of 25 trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC10103004/) found a benefit in a minority of them, so the video does not say it.
+
+**Not known:** how many breads sold as sourdough contain added yeast.
+
 ## Ultra-processed food and additives
 
 **Our rule:** whole foods, no avoidable additives.
