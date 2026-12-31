@@ -47,7 +47,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 ## Tea bags and plastic
 
-**Our rule:** no plastic or paper tea bags. Worst are nylon, PET and PLA, then paper with a plastic seal, then bleached paper, then plain paper. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven. Plain paper is on the list only because loose tea is better.
+**Our rule:** no plastic or paper tea bags. Worst are nylon, PET and PLA, then paper with a plastic seal, then bleached paper, then plain paper. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven. The order is our preference. Plain paper is on the list only because loose tea is better: we found no study proving harm from it. Untreated, unbleached cotton bags are fine.
 
 ### What bags are made of and what they release
 
@@ -74,7 +74,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 ### Instant tea
 
-Flavored instant tea mixes can list sugar and citric acid before the tea. Some add maltodextrin, an anti-caking agent or flavorings. This comes from two labels on [Open Food Facts](https://world.openfoodfacts.org/), not from a study. Plain instant tea can be tea alone.
+Flavored instant tea mixes can list sugar and citric acid before the tea. Some add maltodextrin as a bulking agent, an anti-caking agent or flavorings. Recipes differ, and sugar-free ones exist. This comes from two labels on [Open Food Facts](https://world.openfoodfacts.org/), not from a study. Plain instant tea can be tea alone.
 
 ### What it may do
 
