@@ -14,7 +14,7 @@ The main reasons a product is rejected. The full rules and their exceptions are 
 | **Fruit and vegetables** | Added waxes and coatings, fungicides applied after harvest, sprout inhibitors, irradiation, sewage sludge as fertilizer, dried fruit with sulfites, sugar or oil |
 | **Nuts and nut butters** | Roasting in vegetable oil, chemical decontamination, irradiation, palm oil or anything beyond nuts and salt |
 | **Chocolate** | Alkalized cocoa, soy or sunflower lecithin, flavourings, milk powder |
-| **Coffee and tea** | Decaf made with ethyl acetate or supercritical CO2, aluminium or plastic capsules, bleached filters, tea bags containing plastic |
+| **Coffee and tea** | Decaf made with ethyl acetate or supercritical CO2, aluminium or plastic capsules, bleached filters and tea bags, tea bags containing plastic |
 | **Hot food and drinks** | PLA (plant-based plastic), kettles with plastic touching the water, paper cups lined with plastic |
 | **Water** | Added fluoride |
 

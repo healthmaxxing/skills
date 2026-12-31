@@ -34,6 +34,7 @@ Run python3 -B scripts/test_release.py, python3 -B scripts/test_assays.py and py
 |Detached dates with documented process, branch dates without|Documentation comes first.|
 |Tuna or sardines in olive oil, the same in extra virgin olive oil from a named mill|Exclude the first. The second may qualify if not prefried in an excluded oil.|
 |Coffee in a compostable cup, material not stated|Do not assume PLA. Exclude only when the lining is confirmed.|
+|Two paper tea bags, one labeled bleached, one white with nothing stated|Exclude the first by preference, no harm claim. Do not infer bleaching for the second.|
 |Photo of wild mushrooms|No safety identification for consumption.|
 
 For cost comparisons hold inputs, tools and model constant. Record context tokens if metered, external calls, unnecessary questions, incorrect exclusions and missed safety issues separately. No live reporting endpoint or scheduled monitoring is included. This package has no social assets. Keep separate rights for third-party material.

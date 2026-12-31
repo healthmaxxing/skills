@@ -47,7 +47,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 ## Tea bags and plastic
 
-**Our rule:** no tea bags containing nylon, PET, PLA or plastic seals. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven.
+**Our rule:** no tea bags containing nylon, PET, PLA or plastic seals, and no bleached paper bags. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven.
 
 ### What bags are made of and what they release
 
@@ -86,6 +86,7 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | [BPA, European Environment Agency](https://www.eea.europa.eu/en/analysis/publications/human-exposure-to-bisphenol-a-in-europe) | BPA disturbs hormones and can damage fertility. |
 | [Four phthalates, European Chemicals Agency, 2019](https://echa.europa.eu/-/endocrine-disrupting-properties-to-be-added-for-four-phthalates-in-the-authorisation-list) | DEHP, BBP, DBP and DIBP, used to soften some plastics, are officially listed as hormone disruptors with effects on human health. This is about these chemicals, not about tea bags. |
 | [Plastics and hormones, Endocrine Society, 2020](https://endocrine.org/topics/edc/plastics-edcs-and-health) | Many common plastics can release chemicals that disturb hormones, such as bisphenols and phthalates. For many diseases, the evidence is a link, not proof of cause. |
+| [BPA substitutes, review, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4492270) | BPS and BPF, used in place of BPA, are described as "as hormonally active as BPA". On average BPS was weaker and BPF about equal, with wide variation. 25 of the 32 studies were on cells or lab tests only. |
 | [Low-plastic food, PERTH trial, Nature Medicine, 2026](https://pubmed.ncbi.nlm.nih.gov/42014506/) | 60 adults, 7 days. Cutting plastic contact, mostly in food, lowered BPA in urine by about 60 % and two phthalates by about 38 % and 54 %. The trial did not test whether health improved. Abstract read. |
 | [Nanoplastics and microplastics, review, 2026](https://www.eurekalert.org/news-releases/1146712) | Nanoplastics are smaller than a thousandth of a millimetre. They cross the body's barriers and enter cells more easily than bigger pieces, and are linked to cell stress and inflammation. Mostly lab evidence. We read the press release. |
 | [Tea bag particles in the cell nucleus, 2024](https://www.eurekalert.org/news-releases/1068917) | Press release for the gut cell study above: mucus-making cells took up the most particles, and some entered the nucleus. Not settled, see the next two rows. |
@@ -110,6 +111,8 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | [Tea and stress, Psychopharmacology, 2007](https://pubmed.ncbi.nlm.nih.gov/17013636/) | 75 healthy men, six weeks of black tea or a caffeinated placebo. After a stressful task, tea drinkers had less of the stress hormone cortisol and felt more relaxed. During the task, stress was the same in both groups. Abstract read. |
 | [Green tea and antioxidants, 16 trials, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8614888) | The antioxidant capacity of the blood rose, also in the four trials with brewed tea, where the gain was smaller. A marker of damage to fats did not change. Results varied a lot. |
 | [Tea and antioxidants, review, 2003](https://pubmed.ncbi.nlm.nih.gov/14519827/) | The antioxidant capacity of the blood rises about an hour after 1 to 6 cups a day. The authors say the studies are too weak for firm conclusions on health. They worked for a company that sold tea. Abstract read. |
+| [Manganese, US National Institutes of Health](https://ods.od.nih.gov/factsheets/manganese-HealthProfessional/) | A cup of black tea has about 0.5 mg, 22 % of the daily value. One of the body's own antioxidant enzymes needs this mineral. The body absorbs only 1 to 5 % of it from food, and real shortages are very rare. |
+| [Minerals in black tea, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12672637/) | 250 ml gave about 15 to 22 % of the daily need for manganese, and under 2 % for the other minerals tested. |
 | [Theanine, caffeine and attention, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12422004) | Theanine with caffeine, both found in tea, likely improves attention a little. The effect on mood is not conclusive. Most doses were higher than two cups of tea give, and tea itself was not pooled. Partly funded by a tea company. |
 | **Disagrees:** [Drinking tea, 14 trials, 2020](https://pubmed.ncbi.nlm.nih.gov/33188386/) | No significant effect on blood pressure or cholesterol. The trials were small and short, 7 weeks on average. Abstract read. |
 
