@@ -9,7 +9,7 @@ The main reasons a product is rejected. The full rules and their exceptions are 
 | **Sugar and honey** | Refined sugar, agave, coconut sugar, honey that was ultrafiltered or made by bees fed syrup during production |
 | **Bread, grains, soy** | Added baker's yeast, added gluten, enzymes, flour improvers, puffed cereals, soy protein isolates and textured soy, chemically made soy sauce |
 | **Meat and eggs** | Animals fed soy or GM feed, intensive confinement, routine antibiotics, grain-finished beef, injected water or brine, added nitrites (from vegetable extracts too), liquid smoke, artificial yolk colours |
-| **Fish and seafood** | Shark, swordfish, marlin, farmed fish fed soy, insect meal or vegetable oil, synthetic colouring, sulfites on shrimp, phosphates, surimi, canned fish packed in oil, sardines included, unless it is high-quality extra virgin olive oil |
+| **Fish and seafood** | Shark, swordfish, marlin, farmed fish fed soy, insect meal or vegetable oil, synthetic colouring, sulfites on shrimp, phosphates, surimi, sardines packed in any oil, other canned fish in oil unless it is high-quality extra virgin olive oil |
 | **Dairy** | UHT or powdered milk, added protein, thickeners, microbial rennet, calcium chloride and natamycin in cheese |
 | **Fruit and vegetables** | Added waxes and coatings, fungicides applied after harvest, sprout inhibitors, irradiation, sewage sludge as fertilizer, dried fruit with sulfites, sugar or oil |
 | **Nuts and nut butters** | Roasting in vegetable oil, chemical decontamination, irradiation, palm oil or anything beyond nuts and salt |

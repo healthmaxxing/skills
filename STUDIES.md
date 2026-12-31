@@ -16,7 +16,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 ## Canned sardines and frying
 
-**Our rule:** no sardines fried in seed oil before canning. Prefer steam-cooked. An ingredient list with no oil does not prove the fish was not fried.
+**Our rule:** no sardines fried in seed oil before canning, and none packed in oil, even good olive oil. That last part is our preference: we found no study showing harm from it. Prefer steam-cooked. An ingredient list with no oil does not prove the fish was not fried.
 
 | Source | Finding |
 |---|---|
