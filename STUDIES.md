@@ -162,7 +162,16 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | **Disagrees:** [Sourdough and yeast bread in irritable bowel syndrome, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5707687) | 26 people: no difference in two inflammation markers, and sourdough was not better tolerated. |
 | [Review on wheat sensitivity, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12652921/) | Rates most of the evidence as low or preclinical. Fewer than 30 % of self-reported cases are confirmed in blind tests. |
 
-"There may be degrees in between" in the video is our opinion. The trial in healthy adults does not support it.
+### Digestion and blood sugar
+
+| Source | Finding |
+|---|---|
+| [Sourdough and yeast bread in 36 healthy adults, Nutrients, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6950244) | With a 24-hour starter, half of the bread left the stomach in 31 minutes, against 44 with yeast bread, and blood glucose rose about 25 % less. In the lab, 80 % of the protein was digestible against 64 %. Sponsored by a sourdough supplier. |
+| [Review of 18 trials, 2022](https://pubmed.ncbi.nlm.nih.gov/35943419/) | Taken together, a smaller rise in blood glucose at 60 and 120 minutes, compared with industrial bread or glucose. The certainty is rated low to very low. Abstract read. |
+| [Review of bread-making and blood sugar, 2017](https://www.cambridge.org/core/product/88CFB9752F11AA18E4CC8224FCDD60D3/core-reader) | Organic acids are the leading explanation, not a confirmed one. The page read does not name the sugars eaten during the rise as the reason. |
+| **Disagrees:** [Review of 25 trials, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10103004/) | More than half of the studies against white wheat bread found no clear difference. |
+
+The video says "on average, your blood sugar climbs less".
 
 ### Fructans and iron
 
@@ -181,11 +190,15 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | [Fast bread-making, Campden BRI](https://www.campdenbri.co.uk/blogs/chorleywood-bread-process.php) | From flour to sliced and packed in under four hours. |
 | [US bread standard](https://www.law.cornell.edu/cfr/text/21/136.110), [French decree of 1993](https://faolex.fao.org/docs/pdf/fra198412.pdf), [Which?, UK](https://www.which.co.uk/news/article/why-do-prices-of-sourdough-loaves-vary-so-much-a2xeU8V6tW9s) | US bread rules do not define sourdough. France allows up to 0.2 % added yeast in "pain au levain". The word is not protected in the UK. |
 | [Australian label count](https://www.sustainweb.org/news/jun23-sourfaux-down-under-supermarket-sourdough-in-australia/), [UK count, 2018](https://www.goodto.com/food/food-news/supermarket-sourdough-not-really-sourdough-449152) | Added yeast or additives in 72 of 108 supermarket sourdoughs in Australia, and in 15 of 19 in the UK. Vinegar is among the additions, for the sour taste. Read on pages about the counts, not in the originals. |
+| [Baker's article on wheat gluten, Cargill](https://www.cargill.com/doc/1432219535845/a-bakers-hero-vital-wheat-gluten-article.pdf) | Wheat gluten is sold as a powder, about 75 % protein. It helps bread rise and hold its shape. |
+| Labels: [French country loaf](https://world.openfoodfacts.org/product/3250391109746), [Swiss sourdough loaf](https://world.openfoodfacts.org/product/7616700263145/pain-au-levain-maison-migros) | The first lists deactivated rye sourdough, wheat gluten and yeast. The second lists yeast and wheat gluten. Two examples, not a count. |
+| [Code of the UK bakers' association, 2023](https://www.sustainweb.org/assets/final-abim-sourdough-cop-january-2023-Jan23.pdf), [article on factory sourdough](https://www.yahoo.com/lifestyle/articles/sourdough-bread-buying-might-not-130000447.html) | The code allows inactive sourdough in some breads. The article describes sourdough grown in vats, killed, dried and used as a powder. |
+| [History of sourdough](https://academic.oup.com/fst/article/40/4/20/9260367) | Leavened bread goes back about 5,000 years in Egypt. Commercial baker's yeast sharply cut the use of sourdough in the 19th century. Beer foam was used too. |
 | [How bread is made, Federation of Bakers](https://www.fob.uk.com/wp-content/uploads/2020/02/FS-7-How-bread-is-made.pdf) | Some enzymes count as processing aids and do not appear on the label. |
 
-**Not shown:** that sourdough is less inflammatory for everybody, or that it clearly lowers the rise in blood sugar. [A review of 25 trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC10103004/) found a benefit in a minority of them, so the video does not say it.
+**Not shown:** that sourdough is less inflammatory for everybody.
 
-**Not known:** the share today, or in other countries, of breads sold as sourdough that contain added yeast.
+**Not known:** the share today, or in other countries, of breads sold as sourdough that contain added yeast, added gluten or dried sourdough.
 
 ## Ultra-processed food and additives
 
