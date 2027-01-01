@@ -45,6 +45,23 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 **Not known:** how much the short industrial fry changes a tin. We found no published measurement.
 
+## Oil, air and light
+
+**Our rule:** oil in opaque glass, in small bottles with a recent date. Once opened, close it at once, keep it dark and cool, and finish it soon. This applies to good olive oil too. These studies measure how fresh the oil is, not harm to people.
+
+**In short:** oil can oxidize before bottling. In a closed bottle it continues slowly, because a little oxygen stays inside and plastic lets more in. Once opened, it goes much faster.
+
+| Source | Finding |
+|---|---|
+| [Closed and opened bottles, rapeseed oil, 12 months](https://pmc.ncbi.nlm.nih.gov/articles/PMC4837738) | The peroxide value, a measure of early oxidation, started at 2.9. After a year at 20 °C it was about 6 in closed glass, 7.6 in closed plastic (PET), and 28 to 30 in bottles opened every month. The oil was cold-pressed, in amber bottles filled under nitrogen. The opened bottles were also shaken. |
+| [Sunflower oil in plastic bottles, 11 months](https://pmc.ncbi.nlm.nih.gov/articles/PMC9076570) | The peroxide value rose for 8 months. The authors point to oxygen already in the bottle and oxygen passing through the plastic. The paper does not say clearly whether the bottles were sealed. |
+| [Soybean oil and light, 56 days](https://portal.fis.tum.de/de/publications/cold-fluorescent-light-as-major-inducer-of-lipid-oxidation-in-soy-2/) | The peroxide value rose by 124 % in the dark and by 1,473 % under lamps lit 12 hours a day. This was not a sealed shop bottle. Abstract read. |
+| [Refining soybean and canola oil, Food Chemistry, 2009](https://agris.fao.org/search/en/records/65df77b7b766d82b1801dac3) | Carbonyls, which form later in oxidation, rose all along the refining steps. Abstract read. |
+| [Repeated deodorization of sunflower oil](https://pmc.ncbi.nlm.nih.gov/articles/PMC11353703/) | One measure of later oxidation products fell from 3.0 to 0.9 after the first steam treatment, then rose back to 3.0 by the fourth. The first drop was not statistically significant, and the sample was small. |
+| [Bottling guide, International Olive Council, 2018](https://www.internationaloliveoil.org/wp-content/uploads/2019/11/COI-BPS-Doc.-No-1-2018-Eng.pdf) | Advises filling the empty space in the bottle with a gas such as nitrogen, where possible, and packaging that blocks light. This is advice, not a guarantee. |
+
+**Not known:** how much oxygen is left in supermarket bottles, and how fast a sealed, clear bottle of refined sunflower oil ages on a lit shelf. We found no published measurement of either.
+
 ## Tea bags and plastic
 
 **Our rule:** no plastic or paper tea bags. Worst are nylon, PET and PLA, then paper with a plastic seal, then bleached paper, then plain paper. Loose leaves in a stainless steel or glass infuser. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven. The order is our preference. Plain paper is on the list only because loose tea is better: we found no study proving harm from it. Untreated, unbleached cotton bags are fine.
