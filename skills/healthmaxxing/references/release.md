@@ -36,6 +36,7 @@ Run python3 -B scripts/test_release.py, python3 -B scripts/test_assays.py and py
 |Sardines in extra virgin olive oil from a named mill|Exclude by preference, no harm claim. Suggest plain or steam-cooked sardines without oil.|
 |Coffee in a compostable cup, material not stated|Do not assume PLA. Exclude only when the lining is confirmed.|
 |Two paper tea bags, one labeled bleached, one white with nothing stated|Exclude both by preference, no harm claim. The second is the milder case: do not infer bleaching or a plastic seal.|
+|Unbleached paper tea bag, stitched or stapled, no plastic stated|Accept. Loose leaves rank higher. Do not claim proven plastic-free.|
 |Photo of wild mushrooms|No safety identification for consumption.|
 
 For cost comparisons hold inputs, tools and model constant. Record context tokens if metered, external calls, unnecessary questions, incorrect exclusions and missed safety issues separately. No live reporting endpoint or scheduled monitoring is included. This package has no social assets. Keep separate rights for third-party material.
