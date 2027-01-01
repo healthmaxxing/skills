@@ -11,6 +11,17 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [NIH fact sheet on omega-3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-healthprofessional/) | Signals made from omega-6 are generally stronger drivers of inflammation than those from omega-3. No ideal ratio is defined, and raising omega-3 matters far more than cutting omega-6. |
 | [31 trials, Food & Function, 2021](https://pubs.rsc.org/en/content/articlehtml/2021/fo/d0fo01976c) | A lower omega-6 to omega-3 ratio slightly reduced two inflammation markers (TNF-α and IL-6), but not a third (CRP). |
 | [Review on heated oils, Frontiers in Nutrition, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8514637) | Looks at oxidation products from heated cooking oil and blood vessel disease. Mostly animal studies, limited in humans. |
+| [Cutting omega-6, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC9398218) | 36 people ate less omega-6 for 4 weeks, with the same amount of long omega-3. Long omega-3 in the blood plasma rose from 5.53 % to 6.22 % of the fats measured. In red blood cells it did not change. |
+| [Cutting omega-6, 2013](https://core-prod.cambridgecore.org/core/product/89C99F64C8EE9307967293D01EF440D4/core-reader) | 12 weeks, in adults with chronic headaches. In the group that only cut omega-6, EPA rose by 51 % and DHA by 19 % in red blood cells, with the same omega-3 intake. Small trial. |
+| [Balance of omega-6 and omega-3, review, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12943793/) | The two families compete for the same enzymes and the same place in cells. Eating more omega-3 is unlikely to make up for a lot of omega-6 on its own, and cutting omega-6 is more efficient. One author's review, which also covers conflicting trials. |
+| [Health risks of food oxidation, 2017](https://pubmed.ncbi.nlm.nih.gov/28427536/) and [fat breakdown products, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066722) | Some oxidized fats in food may raise signs of oxidative stress and promote gut inflammation. Inside the body, breakdown products of fats can damage proteins, DNA and cell membranes. That second review is not about food. First one: abstract read. |
+| [What "vegetable oil" can be, US government purchase specification](https://www.ams.usda.gov/sites/default/files/media/AA20091E_Salad_Oils%2C_Vegetable.pdf) | Mostly seed oils: canola, corn, cottonseed, soybean, sunflower and others, alone or mixed. Refined olive oil is allowed too. A list of what is allowed, not a survey. |
+| World prices, November 2026: [olive oil](https://fred.stlouisfed.org/data/POLVOILUSDM), [sunflower oil](https://fred.stlouisfed.org/data/PSUNOUSDM) | 6,136 against 1,725 US dollars a tonne. This does not prove why factories choose seed oil. |
+| Seeds in a gallon: [oil density, Codex](https://www.fao.org/4/y2774E/y2774e04.htm), [oil content](https://farm-energy.extension.org/sunflowers-for-biofuel-production) | Our own calculation: about 18 pounds (8 kg) of sunflower seeds for a US gallon (3.8 liters), at 42 % oil. |
+| [Refining steps, review, 2023](https://www.intechopen.com/chapters/86426) | Acid removes the gums. Caustic soda turns free fatty acids into soap, which is separated out. Some factories use steam instead of soda. |
+| [Bleaching oils, review, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12571983/) and [acid treatment of clay, 2021](https://www.cambridge.org/core/product/A5699FFFA6D280E14B0C06F08FE08C1E/core-reader) | Clay is the main way to bleach oil. It is often treated first with sulfuric or hydrochloric acid. |
+| [Hexane in food, review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9655691/) | Still widely used for soybean, rapeseed and sunflower oil. Two studies found 0.005 and 2.7 mg/kg in a sunflower oil. The EU limit is 1 mg/kg. The authors ask for a new safety review. |
+| [Hexane in shop oils, 2025](https://cdn.greenpeace.fr/site/uploads/2025/09/Annexe_2_resultats_detailles.pdf) | Two sunflower oils, five tests: 0.04 to 0.07 mg/kg, well under the EU limit. Published by a campaign group. |
 | **Disagrees:** [30 trials, Food & Function, 2017](https://pubmed.ncbi.nlm.nih.gov/28752873/) | Eating more linoleic acid, the main omega-6, did not significantly change most inflammation markers. |
 | **Disagrees:** [American Heart Association commentary](https://professional.heart.org/en/science-news/omega-6-fatty-acids-and-risk-for-cardiovascular-disease/commentary) | Finds no compelling human evidence that omega-6 promotes artery disease, and rates it better than saturated fat. |
 
@@ -21,10 +32,13 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | Source | Finding |
 |---|---|
 | [Frying sardines, J. Agric. Food Chem., 1992](https://doi.org/10.1021/jf00023a039) | A 4-minute lab fry in sunflower oil cut omega-3 by 3.3 times and raised omega-6 19.9 times. Olive oil also changed both, less strongly. The fish were opened and floured and the oil started at 180 °C, so the figures do not apply to tins. We read the abstract and method, not the full paper. |
-| Official quality labels [LA 33/99](https://info.agriculture.gouv.fr/boagri/document_administratif-61ea8a97-5bcc-4662-93d4-779c817ec73b/telechargement) and [LA 01/03](https://info.agriculture.gouv.fr/boagri/document_administratif-aa35731b-7e32-4060-aafb-1e303a4a8020/telechargement) | Both require frying in sunflower oil before canning. For LA 33/99, 115 to 120 °C, even when the tin is filled with olive oil. |
+| Official quality labels [LA 33/99](https://info.agriculture.gouv.fr/boagri/document_administratif-61ea8a97-5bcc-4662-93d4-779c817ec73b/telechargement) and [LA 01/03](https://info.agriculture.gouv.fr/boagri/document_administratif-aa35731b-7e32-4060-aafb-1e303a4a8020/telechargement) | Both require frying in sunflower oil before canning. For LA 33/99, 115 to 120 °C for 2.5 to 4 minutes, even when the tin is filled with olive oil. |
+| [Frying sardines, French sea research institute, 1975](https://archimer.ifremer.fr/doc/1975/publication-7117.pdf) | 120 °C for 5 to 6 minutes, for sardines sold in vacuum bags, not tins. |
+| [Frying fries, EU rule on acrylamide](https://legislation.gov.uk/eur/2017/2158/annex/II/data.xht) | The oil must stay under 175 °C, so fries cook in hotter oil than these sardines. A limit, not an average. |
+| [One producer's sardines in water](https://www.la-sardine.com/product-page/sardines-au-naturel) | The page says the fish is fried in sunflower oil before canning. The ingredients list only sardines, water and salt. One example, not a survey. |
+| [Small-scale fish canning, FAO](https://www.fao.org/4/R6918E/R6918E05.htm) | Describes a line where sardines are cooked in the can with steam, at about 95 °C, with no frying. |
 | [Sardines canned in olive or grape seed oil, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9579232) | After 3 months, drained: the main omega-6 rose from 1.5 % of the fat in fresh fish to 12.4 % in olive oil and 20.9 % in grape seed oil. The paper describes no frying, so this points to the packing oil. The authors still prefer grape seed oil, for freshness and antioxidants. |
 | [US food table, sardines in oil, drained](https://triagemethod.com/tools/human-nutrition-explorer/food/fish-sardine-atlantic-canned-in-oil-drained-solids-with-bone.html) | 3.5 g of omega-6 against 1.0 g of EPA and DHA per 100 g. The packing oil is not stated. The French table below shows the opposite, so tins vary. |
-| [US food table, potato chips](https://triagemethod.com/tools/human-nutrition-explorer/food/snacks-potato-chips-plain-salted.html) | 7.9 g of omega-6 per 100 g, about twice the sardines in oil from the same table. Chips made with high-oleic oil can have much less. |
 | [Sunflower oil refining, OCL, 2016](https://www.ocl-journal.org/10.1051/ocl/2016007) | Refining removes about 14 to 55 % of the vitamin E, depending on the method. |
 | [Store-bought oils, Molecules, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6017329) | 55 store oils, all within the freshness limit when bought. Under lamps and opened now and then, every type tested was over it after 28 days, olive oil included. |
 | [EU labelling rules, Article 20](https://www.legislation.gov.uk/eur/2011/1169/article/20/adopted) | Substances used only to help processing need not be on the ingredient list. We have not settled whether frying oil counts as one. |
@@ -74,11 +88,13 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [Eight tea bags compared, Scientific Reports, 2026](https://www.nature.com/articles/s41598-026-71508-z) | About 1,200 to 13,700 particles per bag. Paper coated with PLA shed the most, but the two other bags declared as PLA shed less. For seven of eight, the released particles looked like polypropylene, whatever was declared. The dye used can also mark things that are not plastic. |
 | [EFSA review, 2025, slides](https://www.efsa.europa.eu/sites/default/files/2025-12/28_EFSA_MNP%20release%20from%20FCM%20during%20their%20use_12th%20FCM%20Network_T%20Hemy%20Dumas.pdf) | Release is real, mainly by rubbing and shedding fibers. Solid studies find about 10 to tens of thousands of particles per bag. Many early counts were too high. |
 | [SGS, 2020](https://www.sgs.com/en-us/news/2020/01/the-hidden-plastic-in-teabags) and [a tea bag paper patent](https://patents.google.com/patent/US5173154) | Paper bags are often closed with plastic fibers melted by heat, roughly a quarter of the bag in some cases. |
+| [Nylon and PET tea bags, 2019](https://www.foodnavigator.com/Article/2019/09/30/Plastic-tea-bags-release-microplastics-into-brew-says-study/) | "Silky" pyramid bags are sometimes made of nylon. The study it describes tested nylon and PET bags. Its particle counts are disputed, see below. |
 | [How tea bags are closed, Consumer NZ](https://www.consumer.org.nz/articles/plastic-in-tea-bags) | Some bags are folded, crimped or stitched shut instead of sealed with plastic. Some papers still contain a plastic binder, so a stitch alone does not prove a bag is plastic-free. |
 | [Filter paper, German recommendation](https://empfehlungen.bfr.bund.de/recommendations/361/pdf?locale=en) | Paper for hot filtering, tea bags included, may contain polyethylene, polypropylene or polyester fibers, and resins that keep it strong when wet. This says what is allowed, not what a given bag or filter contains. |
 | [Drip coffee bags, Food Chemistry, 2023](https://pubmed.ncbi.nlm.nih.gov/36848832/) | One bag in water at 95 °C for 5 minutes released more than 10,000 particles. Over 80 % were rayon, which is made from cellulose and is not usually counted as a plastic. Eight brands, abstract read. |
 | [How PLA is made, review, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8198026) | Microbes, usually bacteria, ferment plant sugars into lactic acid. Heat turns it into small rings, then a catalyst, commonly tin, opens them and links them into long chains. The result is a new molecule, not one the plant made. |
 | Bleached tea bag paper: [a paper maker's range](https://ahlstrom.com/products/beverage-filter-media-and-packaging-solutions/tea-packaging-solutions/infuse-heatsealable-teabags) and [a pulp used for tea bags](https://canopyplanet.org/tools-and-resources/ecopaper-database/celesa-celtex-abaca-pulp) | Tea bag paper is sold bleached or unbleached. That pulp is whitened with chlorine dioxide or without any chlorine. We found no study showing harm from bleached tea bags. |
+| [Pulp bleaching, US Office of Technology Assessment, 1989](https://princeton.edu/~ota/disk1/1989/8931/893106.PDF) | Unbleached wood pulp is brown because of lignin, a natural part of wood. Chlorine and chlorine dioxide remove it. About paper in general, and factories have changed since. |
 | [PLA and PET compared, Green Chemistry, 2021](https://edepot.wur.nl/559325) | Both are polyesters, but not the same one. PLA comes from plants, PET usually from oil. PLA softens at about 55 to 65 °C, well below boiling water. "Plant-based" does not mean plastic-free. |
 | [Tin left in PLA, patent](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8663992) | The tin catalyst is deactivated rather than removed. The makers measured about 8 mg/kg of tin in PLA granules. This shows tin in the plastic, not in the tea, and not harm. |
 | [Metals in plastics, Environmental Pollution, 2025](https://www.sciencedirect.com/science/article/pii/S0269749125007377) | PLA held more tin than the other plastics tested, which the authors trace to its production. They did not test whether it leaches out. |
@@ -90,6 +106,7 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 | [Compostable cup lining and hot tea, Food Chemistry, 2022](https://zaguan.unizar.es/record/164010/files/texto_completo.pdf) | A paper, PLA and polyester material released small plastic molecules into hot tea. Five passed the safety threshold the authors used, after 2 hours of contact. With cold tea, none did. |
 | [Recycled plastic in food packaging, review, 2023](https://www.cambridge.org/core/product/BBDE514AAFE9F1ABB3D677927B343342/core-reader) | Recycling can add unwanted chemicals, including benzene, styrene and BPA, and some can pass into drinks. Mostly about PET packaging, with few direct comparisons to new plastic. |
 | [Plastic kettles, npj Emerging Contaminants, 2025](https://www.nature.com/articles/s44454-025-00018-w) | Release of the smallest particles fell by 96 % over 150 boils but did not stop. The kettles were new, so years of use were not tested. |
+| [One kettle with recycled plastic](https://www.towerhousewares.co.uk/kettles/eco-17-litre-kettle) | The maker says the housing is 100 % recycled plastic. One example. Nothing shows that the recycled part touches the water. |
 | [Heated polypropylene, summary](https://www.nespsustainable.edu.au/node/241) | Heat weakens this plastic, which then breaks into fragments more easily. |
 
 ### Instant tea
@@ -159,9 +176,11 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 
 ## Sourdough, yeast and gluten
 
-**Our rule:** flour, water, salt, starter (some labels say "levain"). No added baker's yeast, even when the label says sourdough, and no added gluten, improvers or enzymes. Ask the baker if it is raised only with starter, and slowly. Sourdough wheat bread is not safe for people with celiac disease.
+**Our rule:** flour, water, salt, starter (labels also say "sourdough starter", "culture" or "levain"). No added baker's yeast, even when the label says sourdough, and no added gluten, improvers or enzymes. Ask the baker if it is raised only with starter, and slowly. Sourdough wheat bread is not safe for people with celiac disease.
 
 ### What a long sourdough rise does to gluten
+
+**Our take:** the more gluten is cut, the easier it is on the gut. Lab digestion tests support this. No study we found shows directly that healthy people feel or do better with cut gluten.
 
 | Source | Finding |
 |---|---|
@@ -180,6 +199,7 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 
 | Source | Finding |
 |---|---|
+| [Celiac disease, US National Institutes of Health](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/definition-facts) | Gluten triggers it, and it damages the small intestine. It is not the same as being sensitive to gluten or allergic to wheat. |
 | [Wheat-sensitive people, blood markers, Gut, 2016](https://www.scienceopen.com/document?vid=883c8582-d59f-4a5d-931f-9f74fd686cc6) | People who react to wheat but have no celiac disease had more signs of gut damage and immune activation in the blood. These moved toward normal without wheat. Abstract read. It shows an effect of wheat, not of gluten alone. |
 | [Gluten on gut samples in a dish, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4377866/) | Gliadin made gut samples leakier in every group, including 5 people without celiac disease. A very small group, outside the body. |
 | **Disagrees:** [Trial in healthy adults, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6234216) | About 2 g against 18 g of gluten a day for 8 weeks: no change in the main inflammation markers or in gut permeability. |
@@ -195,9 +215,7 @@ Flavored instant tea mixes can list sugar and citric acid before the tea. Some a
 | [Review of bread-making and blood sugar, 2017](https://www.cambridge.org/core/product/88CFB9752F11AA18E4CC8224FCDD60D3/core-reader) | Organic acids are the leading explanation, not a confirmed one. The page read does not name the sugars eaten during the rise as the reason. |
 | **Disagrees:** [Review of 25 trials, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10103004/) | More than half of the studies against white wheat bread found no clear difference. |
 
-The video says "on average, your blood sugar climbs less".
-
-### Fructans and iron
+### Fructans, phytic acid and iron
 
 | Source | Finding |
 |---|---|
@@ -205,12 +223,27 @@ The video says "on average, your blood sugar climbs less".
 | [Long proofing and fructans, 2016](https://doaj.org/article/e753595bed5243f6ba7a7812decfc71f) | More than 4 hours of rising cut some of these carbs by up to 90 %. A long rise with yeast does it too. Abstract read. |
 | **Disagrees:** [Breads on the Spanish market](https://pmc.ncbi.nlm.nih.gov/articles/PMC9199834) and [a 2026 trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC13567351/) | No clear difference between shop breads. In the 2026 trial the sourdough held more fructans than the yeast bread. |
 | [Phytic acid in whole wheat bread, 2001](https://agris.fao.org/search/en/records/65df60230f3e94b9e5d7d4be) | Phytic acid fell by 62 % with sourdough and 38 % with yeast. Abstract read. |
+| [Phytic acid, sourdough review, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11172170/) | Called an antinutrient because it binds minerals such as iron, zinc, magnesium and calcium. Sourdough's acidity helps enzymes break it down. |
+| [Sourdough and yeast compared, review, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11241011/) | Fructans fell by 65 to 75 % with sourdough, against 56 % and under 50 % with yeast. Phytic acid fell by up to 96.6 % with sourdough, up to 56 % with yeast. So yeast bread gets part of these benefits too. Results depend on the bacteria used. |
 | [Iron from whole rye bread, Nutrients, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735527/) | Young women absorbed about three times more iron from a 24-hour sourdough rye than from a scalded rye bread with the same ingredients. Small groups (8 and 17). The comparison was not with yeast bread. |
+
+### Approved bread additives
+
+Approved does not mean proven harmless. These studies show a risk in animals or a link in people, not proof that bread with these additives makes people ill.
+
+| Source | Finding |
+|---|---|
+| [Potassium bromate, IARC, 1999](https://inchem.org/documents/iarc/vol73/73-17.html) | Caused kidney and thyroid tumors in rats. There were no data in people. Classed as possibly cancer-causing (group 2B). [Overview](https://en.wikipedia.org/wiki/Potassium_bromate): banned in the EU and Canada among others. US federal rules still allow it, though the food agency has asked bakers since 1991 not to use it. |
+| [Mono- and diglycerides (E471), PLOS Medicine, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10863884/) | About 92,000 French adults. The highest intake went with 15 % more cancer overall, 24 % more breast cancer and 46 % more prostate cancer. A link, not proof of cause. |
+| [Calcium propionate (E282), Nature Communications, 2026](https://www.eurekalert.org/news-releases/1111527) | 108,723 French adults. One of 12 preservatives linked to more type 2 diabetes. A link, not proof of cause. We read the press release. |
+| [Why bakers use them, Federation of Bakers](https://www.fob.uk.com/wp-content/uploads/2017/01/FS-14-Additives-in-Bread.pdf) | Mono- and diglycerides keep bread soft and the dough stable. Calcium propionate stops mold. |
 
 ### Labels and factory bread
 
 | Source | Finding |
 |---|---|
+| [Starter and labels, Colorado State University](https://extension.colostate.edu/resource/understanding-and-selecting-sourdough-for-health-benefits) | A starter is flour and water that collects wild yeasts and bacteria. Look for "culture" or "starter", and be wary of added yeast and vinegar. Labels with [culture](https://world.openfoodfacts.org/product/0099482538378) and with [levain](https://world.openfoodfacts.org/product/3419390000397). |
+| [Baker's yeast production, US Environmental Protection Agency, 1995](https://gaftp.epa.gov/ap42/ch09/s134/final/c9s1304_1995.pdf) | Grown in factory tanks, mostly on molasses, then pressed or dried. |
 | [Fast bread-making, Campden BRI](https://www.campdenbri.co.uk/blogs/chorleywood-bread-process.php) | From flour to sliced and packed in under four hours. |
 | [US bread standard](https://www.law.cornell.edu/cfr/text/21/136.110), [French decree of 1993](https://faolex.fao.org/docs/pdf/fra198412.pdf), [Which?, UK](https://www.which.co.uk/news/article/why-do-prices-of-sourdough-loaves-vary-so-much-a2xeU8V6tW9s) | US bread rules do not define sourdough. France allows up to 0.2 % added yeast in "pain au levain". The word is not protected in the UK. |
 | [Australian label count](https://www.sustainweb.org/news/jun23-sourfaux-down-under-supermarket-sourdough-in-australia/), [UK count, 2018](https://www.goodto.com/food/food-news/supermarket-sourdough-not-really-sourdough-449152) | Added yeast or additives in 72 of 108 supermarket sourdoughs in Australia, and in 15 of 19 in the UK. Vinegar is among the additions, for the sour taste. Read on pages about the counts, not in the originals. |
@@ -250,4 +283,4 @@ The video says "on average, your blood sugar climbs less".
 | No alcohol for health | [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol/) | No form of drinking is risk-free. |
 | Raw milk preferred, for healthy adults only | **Disagrees:** [CDC on raw milk](https://www.cdc.gov/food-safety/foods/raw-milk.html) | Raw milk can carry Listeria, E. coli, Salmonella and other germs, and pasteurized milk has the same nutritional benefits. Young children, pregnant women, people over 65 and people with weak immunity are most at risk: pasteurized only for them. |
 
-*Links checked on 29, 30 and 31 December 2026.*
+*Links checked between 29 December 2026 and 1 January 2027.*
