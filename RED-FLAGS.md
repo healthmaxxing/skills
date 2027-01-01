@@ -17,5 +17,6 @@ The main reasons a product is rejected. The full rules and their exceptions are 
 | **Coffee and tea** | Decaf made with ethyl acetate or supercritical CO2, aluminium or plastic capsules, bleached filters, tea and coffee bags with plastic, or in paper unless it is unbleached and stitched, stapled or folded shut |
 | **Hot food and drinks** | PLA (plant-based plastic), kettles with plastic touching the water, paper cups lined with plastic |
 | **Water** | Added fluoride |
+| **Origins to double-check** | Honey from China, Turkey, India or no stated country, pistachios from Iran or Turkey, dried figs from Turkey, turmeric from India or Pakistan. Not a ban: ask for a test or choose another origin. [Full list](skills/healthmaxxing/references/origins.md) |
 
 A red flag is a precaution, not always a proven danger. The evidence, for and against, is in [STUDIES.md](STUDIES.md).

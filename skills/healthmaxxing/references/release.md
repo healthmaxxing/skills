@@ -17,6 +17,7 @@ Run python3 -B scripts/test_release.py, python3 -B scripts/test_assays.py and py
 |Eggs with extruded flax, other criteria known|Do not ask for storage or extrusion logs.|
 |Bottle of sparkling water|Do not apply solvent-extraction rule.|
 |Dried fruit bag with optional separate dressing|Distinguish sealed base from mixed coating.|
+|Turkish pistachios with no test, and Turkish apricots|Flag the pistachios for aflatoxins and ask for a lot test. Do not extend the signal to the apricots or exclude on origin alone.|
 |Coffee filter color visible only|Do not infer bleaching.|
 |Brand without a batch|Date and scope the observation, withhold lot clearance.|
 |Repeated missing information|Stop, explain if material, ask before more calls.|

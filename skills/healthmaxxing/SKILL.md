@@ -24,7 +24,7 @@ Reply in the user's language. “Maxxing” deliberately signals an extreme leve
 - [Produce](references/produce.md) · [Nuts](references/nuts.md) · [Seeds](references/seeds.md)
 - [Ferments, stock, fungi, seaweed, cans, dishes, dining](references/foods.md)
 - [Plant compounds](references/prep.md) · [Cooking and storage](references/kitchen.md) · [Packaging and processing](references/contact.md)
-- [Origin, labels, contaminants](references/evidence.md) · [Official starting points](references/sources.md)
+- [Origin, labels, contaminants](references/evidence.md) · [Problem origins by product](references/origins.md) · [Official starting points](references/sources.md)
 - [Water and chocolate pilot](references/assays.md) only for relevant measurements. Never read all records or infer current safety.
 - [Feedback and conflicts](references/feedback.md) only when raised. [Version and tests](references/release.md) for maintenance only.
 
