@@ -6,7 +6,7 @@ EU list means extra border checks under Regulation 2019/1793, as amended in June
 
 |Product|Origin to question|What checks found|Ask for|
 |---|---|---|---|
-|Honey|China, Turkey, India, unstated origin, blends of several countries|Signs of added syrup. Data disagree on China|Named beekeeper or area, single country|
+|Honey|China, Turkey, India, unstated origin, blends of several countries|Signs of added syrup. Data disagree between tests, above all on China|Named beekeeper or area, single country. Pollen can be removed or added, so a pollen test alone does not prove origin|
 |Pistachios|Iran, Turkey|EU list: aflatoxins|Lot test for aflatoxins|
 |Dried figs|Turkey|EU list: aflatoxins and ochratoxin A|Lot test for both|
 |Hazelnuts|Azerbaijan, Georgia|EU list: aflatoxins|Lot test for aflatoxins|
@@ -18,11 +18,11 @@ EU list means extra border checks under Regulation 2019/1793, as amended in June
 |Nutmeg|Indonesia|EU list: aflatoxins, compliance improving|Lot test|
 |Tea|China|EU list: pesticide residues|Organic from a named garden, residue test|
 |Rice|India, Pakistan|EU list: pesticide residues, and mold toxins for Pakistan|Residue test|
-|Rice|Italy (arborio), southeastern United States|More arsenic than Californian or Thai rice in one US test. Indian basmati: less arsenic, more cadmium|Inorganic arsenic and cadmium test|
+|Rice|Italy (arborio), southeastern United States|More arsenic than Californian rice in one US test by a campaign group. A weak signal. Indian basmati: less arsenic, more cadmium|Inorganic arsenic and cadmium test|
 |Vine leaves|Egypt, Turkey|EU list: pesticide residues|Organic or another origin|
 |Lemons, pomegranates, tomatoes, peppers|Turkey|EU list: pesticide residues|Organic or another origin|
 |Strawberries, oranges, peppers|Egypt|EU list: pesticide residues|Organic or another origin|
 |Cocoa|Central and South America, such as Colombia and Ecuador|More cadmium on average, from the soil|Cadmium test. Many remain under the limit|
-|Farmed shrimp|India, Vietnam, China|US border refusals for banned antibiotics|Wild, or audited farm with antibiotic tests|
+|Farmed shrimp|China, India, Vietnam, Bangladesh, Malaysia|US import alerts for banned or unapproved antibiotics: all farmed shrimp from China, named companies elsewhere|Wild, or audited farm with antibiotic tests|
 
 Ground cinnamon: US alerts name brands with too much lead but rarely the growing country. Check the current alert, not the origin.
