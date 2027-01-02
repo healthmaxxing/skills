@@ -5,7 +5,7 @@ The main reasons a product is rejected. The full rules and their exceptions are 
 | | Red flags |
 |---|---|
 | **Any food** | Ultra-processed fillers, refined starches, added flavours (natural ones too), preservatives, added citric acid, gums, sweeteners, GM ingredients, extraction with solvents such as hexane |
-| **Oils and fats** | Sunflower, rapeseed, soy, corn, cottonseed, grapeseed and peanut oil, any refined oil, margarine, oil sold in clear glass or plastic. Oil also counts when it was only used for pre-frying, coating or greasing |
+| **Oils and fats** | Sunflower, rapeseed, soy, corn, cottonseed, grapeseed and peanut oil, any refined oil, margarine (also sold as plant butter, butter alternative or vegan block), oil sold in clear glass or plastic. Oil also counts when it was only used for pre-frying, coating or greasing |
 | **Sugar and honey** | Refined sugar, agave, coconut sugar, honey that was ultrafiltered or made by bees fed syrup during production |
 | **Bread, grains, soy** | Added baker's yeast, added gluten, enzymes, flour improvers, puffed cereals, soy protein isolates and textured soy, chemically made soy sauce |
 | **Meat and eggs** | Animals fed soy or GM feed, intensive confinement, routine antibiotics, grain-finished beef, injected water or brine, added nitrites (from vegetable extracts too), liquid smoke, artificial yolk colours |

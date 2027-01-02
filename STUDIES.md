@@ -76,6 +76,52 @@ What the main rules rest on, how strong it is, and what disagrees. Rules not lis
 
 **Not known:** how much oxygen is left in supermarket bottles, and how fast a sealed, clear bottle of refined sunflower oil ages on a lit shelf. We found no published measurement of either.
 
+## Margarine and butter
+
+**Our rule:** no margarine, whatever its name, and no butter blended with vegetable oil. Real butter is cream, sometimes cultures, sometimes salt. Our reason is the refined oils and the heavy processing. We found no study proving that today's margarine makes people ill, and some trials favor it over butter. See also [seed oils](#seed-oils-and-omega-6) and [refining](#canned-sardines-and-frying).
+
+### How they are made
+
+| Source | Finding |
+|---|---|
+| [Butter, dairy processing handbook](https://dairyprocessinghandbook.tetrapak.com/chapter/butter) | At least 80 % milk fat and at most 16 % water. The cream can be fermented first, for a richer aroma. Written by an equipment maker. |
+| [Hard fats for margarine, Oklahoma State University](https://extension.okstate.edu/fact-sheets/trans-free-fat-alternatives) | Palm, palm kernel and coconut oils, fully hardened oils or rearranged fats now replace partly hydrogenated oil, which was rich in trans fat. |
+| [Rearranging fats, American Oil Chemists' Society](https://www.aocs.org/resource/chemical-interesterification/) | A chemical such as sodium methoxide shuffles the fats in about 30 minutes. Stopping it with water leaves soap and can leave a color, so the fat is cleaned, bleached and steamed again. Some factories use enzymes instead. |
+| [Refining coconut oil, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6542917/) | Steamed at 230 °C. Two families of unwanted substances, 3-MCPD esters and glycidyl esters, rose sharply, mostly at that step. |
+| [Coconut oil and oxygen, 2025](https://www.mdpi.com/2076-3417/15/20/11070) | Five coconut oils lasted from about 26 to 125 hours at 120 °C. No other oil was tested, so this does not rank them. |
+
+We think margarine is probably the most processed ingredient there is. That is our opinion: no ranking exists.
+
+### Oxidation
+
+| Source | Finding |
+|---|---|
+| [Oxygen and delicate fats, Lipids, 1987](https://pubmed.ncbi.nlm.nih.gov/3600206/) | DHA, an omega-3 from fish, oxidizes about five times faster than the main omega-6. Pure fats in a laboratory. Abstract read. |
+| [Before and after rearranging, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6848835/) | Blends of palm and sunflower fat lasted 14.8 to 22.2 hours before, and 3.4 to 8.9 hours after, at 110 °C. |
+| [Margarine in storage, Antioxidants, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7825023/) | Over 180 days at 15 °C, early oxidation rose in all four margarines tested, roughly four to seven times. |
+| [Oxidized fat in mice, Journal of Lipid Research, 2012](https://pubmed.ncbi.nlm.nih.gov/22865918/) | Eight weeks of oxidized omega-3 fat caused inflammation in the gut. Mice, and not margarine. Abstract read. |
+
+### Trans fat
+
+| Source | Finding |
+|---|---|
+| [Trans fat in Japan, Journal of Oleo Science, 2025](https://www.jstage.jst.go.jp/article/jos/74/4/74_ess24341/_html/-char/en) | About 1 g per 100 g in margarine, now mostly formed when the oil is steamed. Butter has more, 2.7 g, made naturally in the cow. |
+| [Eighteen Spanish margarines, Nutrients, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5537781/) | All had some, from 0.29 to 0.72 g per 100 g of fat. These are low amounts. |
+| [Trans fat and heart disease, review, The BMJ, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4532752/) | The man-made kind went with 42 % more heart disease and 18 % more deaths from it. The kind from cows went with neither. Only 2 or 3 studies for each, and people ate about 2.5 times less of the cow's kind, so the amount may explain part of the gap. |
+| **Disagrees:** [Natural trans fat, 106 adults, 2015](https://pubmed.ncbi.nlm.nih.gov/26561632/) | At about 3 % of calories, far more than butter usually gives, it raised LDL cholesterol, as the man-made kind did. It also raised HDL. Abstract read. |
+
+### What speaks for margarine
+
+| Source | Finding |
+|---|---|
+| **Disagrees:** [Butter, oil and margarines, New England Journal of Medicine, 1999](https://pubmed.ncbi.nlm.nih.gov/10379016/) | 36 adults, 35 days on each diet. LDL cholesterol was 5 % lower with stick margarine than with butter, 9 % with soft margarine and 12 % with soybean oil. Abstract read. |
+| **Disagrees:** [Replacing saturated fat, 8 trials, PLoS Medicine, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2843598) | 13,614 people. With polyunsaturated fat instead, there were 19 % fewer heart disease events. Total deaths did not change. |
+| **Mixed:** [Emulsifiers and human gut bacteria, Microbiome, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7986288/) | In a laboratory, mono- and diglycerides (E471) changed gut bacteria little, unlike two other emulsifiers. For the link with cancer, see [bread additives](#approved-bread-additives). |
+
+### Where it hides
+
+Examples from labels, not a count: [ready-to-bake croissants](https://world.openfoodfacts.org/product/3392590202399), [garlic bread](https://world.openfoodfacts.org/product/5020379135221) and an [oat bar](https://world.openfoodfacts.org/product/5024879005176). Since 2019, some margarine-type spreads have been [sold as "plant butter"](https://foodinstitute.com/focus/margarine-gets-makeover-2).
+
 ## Tea bags and plastic
 
 **Our rule:** loose leaves in a stainless steel or glass infuser are best. A paper bag is fine if it is unbleached and stitched, stapled or folded shut, with no plastic stated. So is untreated, unbleached cotton. Everything else is out. Worst are nylon, PET and PLA, then paper with a plastic seal, then bleached paper, then plain paper that does not say how it is made or closed. The same goes for herbal infusions and coffee bags. For the same reason: no PLA with hot food or drinks, no kettles with plastic touching the water, no paper cups lined with plastic. This is a precaution: harm to people is not proven. The order is our preference, and we found no study proving harm from plain paper.
@@ -304,4 +350,4 @@ Approved does not mean proven harmless. These studies show a risk in animals or 
 | No alcohol for health | [WHO fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol/) | No form of drinking is risk-free. |
 | Raw milk preferred, for healthy adults only | **Disagrees:** [CDC on raw milk](https://www.cdc.gov/food-safety/foods/raw-milk.html) | Raw milk can carry Listeria, E. coli, Salmonella and other germs, and pasteurized milk has the same nutritional benefits. Young children, pregnant women, people over 65 and people with weak immunity are most at risk: pasteurized only for them. |
 
-*Links checked between 29 December 2026 and 1 January 2027.*
+*Links checked between 29 December 2026 and 2 January 2027.*
